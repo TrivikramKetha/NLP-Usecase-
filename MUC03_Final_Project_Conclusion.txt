@@ -1,0 +1,146 @@
+
+================================================================
+                 MUC03 - FINAL PROJECT CONCLUSION
+================================================================
+
+PROJECT TITLE:
+
+PO Line Item Matching - Order Entry Automation
+for an Industrial Supplies Distributor
+
+
+1. BUSINESS PROBLEM
+
+The organization receives purchase orders containing inconsistent
+product descriptions, abbreviations, customer-specific part
+numbers and incomplete technical specifications.
+
+Manual product matching requires significant processing time
+and can result in incorrect product selections.
+
+
+2. PROPOSED SOLUTION
+
+We developed a hybrid NLP-based product matching system using:
+
+- Text cleaning and abbreviation expansion
+- Technical specification normalization
+- Customer cross-reference matching
+- Historical customer purchase matching
+- TF-IDF candidate retrieval
+- Sentence Transformer semantic retrieval
+- Local Ollama and hosted Gemini LLM evaluation
+- Rule-based technical attribute extraction
+- Candidate feature engineering
+- CatBoost classification and candidate re-ranking
+- Confidence-based automation and human review
+
+
+3. DATASET SUMMARY
+
+Catalogue Products       : 15,351
+Total Order Lines        : 250,000
+Matched Order Lines      : 225,000
+Pending Order Lines      : 25,000
+Training Order Lines     : 166,539
+Validation Order Lines   : 42,791
+Testing Order Lines      : 15,670
+Model Input Features     : 40
+
+
+4. FINAL TEST MODEL PERFORMANCE
+
+TF-IDF Top-1 Accuracy              : 46.88%
+Sentence Transformer Top-1         : 27.08%
+Hybrid CatBoost Top-1 Accuracy     : 52.35%
+Hybrid CatBoost Top-5 Accuracy     : 76.51%
+Hybrid Candidate Recall            : 78.47%
+Top-1 Improvement                  : 5.48 pp
+Top-5 Improvement                  : 2.62 pp
+
+
+5. AUTOMATION PERFORMANCE
+
+Selected Confidence Threshold      : 0.837523
+Test Automation Coverage           : 18.67%
+Automatic Matching Accuracy        : 98.50%
+Incorrect Automatic Matching Rate  : 1.50%
+
+Maximum Acceptable Error Rate      : 2.00%
+
+Business Requirement Status        :
+PASSED
+
+
+6. ESTIMATED BUSINESS IMPACT
+
+Average Monthly Order Lines        : 41,667
+Average Manual Entry Time          : 117.62 sec
+Current Monthly Manual Hours       : 1,361.39
+Estimated Remaining Manual Hours   : 1,107.27
+Estimated Monthly Hours Saved      : 254.12
+Estimated Annual Hours Saved       : 3,049.44
+Estimated Workload Reduction       : 18.67%
+
+Savings Status:
+Pilot estimate
+
+These estimates exclude system maintenance, monitoring,
+additional review overhead and error correction costs.
+
+
+7. FINAL PENDING ORDER PREDICTIONS
+
+Total Pending Predictions          : 25,000
+Automatic Entry Orders             : 4,606
+Human Review Orders                : 20,394
+Pending Automation Coverage        : 18.42%
+Pending Human Review Coverage      : 81.58%
+
+Submission File:
+MUC03_Pending_Predictions.csv
+
+Submission Validation:
+PASSED
+
+
+8. BUSINESS RECOMMENDATION
+
+Proceed with a controlled pilot of the hybrid product matching system. Automatically process high-confidence orders and send uncertain predictions to human review.
+
+
+9. PROJECT LIMITATIONS
+
+- Pending orders do not contain verified matching labels.
+- Model confidence scores are not guaranteed probabilities.
+- Matching errors are a proxy for potential shipment errors.
+- Synthetic dataset performance may differ from real operations.
+- LLM extraction performance depends on the evaluated records.
+- Estimated business savings require operational validation.
+
+
+10. FUTURE ENHANCEMENTS
+
+- Integrate the matching system with ERP platforms.
+- Improve technical specification extraction.
+- Expand customer-specific product mappings.
+- Collect human review feedback for model improvement.
+- Monitor model accuracy and data drift continuously.
+- Conduct controlled pilot testing before full deployment.
+
+
+11. FINAL CONCLUSION
+
+The proposed hybrid matching system combines traditional NLP,
+semantic embeddings, technical attribute extraction and machine
+learning to recommend suitable catalogue products.
+
+Confidence-based routing provides a mechanism for balancing
+automation efficiency and product matching reliability.
+
+The final prediction file provides SKU recommendations and
+routing decisions for the pending purchase order lines.
+
+================================================================
+                      END OF PROJECT
+================================================================

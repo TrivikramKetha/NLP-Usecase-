@@ -1,0 +1,19 @@
+{
+    "test_top1_accuracy": 52.35481812380345,
+    "test_top5_accuracy": 76.50925335035099,
+    "top1_improvement": 5.4754307594128875,
+    "automation_coverage": 18.666241225271218,
+    "incorrect_matching_rate": 1.5042735042735043,
+    "estimated_monthly_hours_saved": 254.11967311919443,
+    "estimated_annual_hours_saved": 3049.436077430333,
+    "test_requirement_met": true,
+    "recommendation": "Proceed with a controlled pilot of the hybrid product matching system. Automatically process high-confidence orders and send uncertain predictions to human review.",
+    "future_improvements": [
+        "Collect additional human-verified matching records.",
+        "Improve technical attribute extraction rules.",
+        "Expand customer cross-reference mappings.",
+        "Analyze frequently misclassified products.",
+        "Monitor model performance and data drift.",
+        "Use human review feedback for future retraining."
+    ]
+}

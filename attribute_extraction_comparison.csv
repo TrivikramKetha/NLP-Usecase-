@@ -1,0 +1,19 @@
+Model,Attribute,Accuracy (%),Missing Attributes,Invented Attributes,Hallucination Rate (%)
+Ollama Llama 3.2,product_type,14.6,0,0,
+Ollama Llama 3.2,material,29.799999999999997,110,87,79.0909090909091
+Ollama Llama 3.2,size,31.2,42,16,38.095238095238095
+Ollama Llama 3.2,length,48.6,258,21,8.13953488372093
+Ollama Llama 3.2,grade,30.8,91,5,5.4945054945054945
+Ollama Llama 3.2,finish,38.0,123,16,13.008130081300814
+Gemini Flash Lite,product_type,35.8,0,0,
+Gemini Flash Lite,material,64.2,110,16,14.545454545454545
+Gemini Flash Lite,size,46.800000000000004,42,2,4.761904761904762
+Gemini Flash Lite,length,55.800000000000004,258,25,9.689922480620156
+Gemini Flash Lite,grade,46.6,91,1,1.098901098901099
+Gemini Flash Lite,finish,62.6,123,9,7.317073170731707
+Rule-Based Extraction,product_type,14.799999999999999,0,0,
+Rule-Based Extraction,material,56.599999999999994,110,4,3.6363636363636362
+Rule-Based Extraction,size,47.0,42,0,0.0
+Rule-Based Extraction,length,66.60000000000001,258,61,23.643410852713178
+Rule-Based Extraction,grade,70.39999999999999,91,1,1.098901098901099
+Rule-Based Extraction,finish,60.0,123,1,0.8130081300813009

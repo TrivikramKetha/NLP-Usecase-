@@ -1,0 +1,10 @@
+Validation Check,Status
+Correct Column Names,PASS
+Exactly 25000 Pending Predictions,PASS
+All Pending Orders Included,PASS
+No Duplicate Line IDs,PASS
+No Missing Values,PASS
+All Predicted SKUs Exist in Catalogue,PASS
+Valid Routing Labels,PASS
+Automation Safety Check,PASS
+Routing Decisions Match Model Results,PASS

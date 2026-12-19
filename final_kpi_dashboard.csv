@@ -1,0 +1,14 @@
+KPI,Value
+TF-IDF Top-1 Accuracy (%),46.87938736439056
+Sentence Transformer Top-1 Accuracy (%),27.083599234205487
+Improved Matcher Top-1 Accuracy (%),52.35481812380345
+Improved Matcher Top-5 Accuracy (%),76.50925335035099
+Top-1 Accuracy Improvement (percentage points),5.4754307594128875
+Hybrid Candidate Recall (%),78.468410976388
+Selected Confidence Threshold,0.8375228171026359
+Automation Coverage (%),18.666241225271218
+Automatic Matching Accuracy (%),98.4957264957265
+Incorrect Automatic Matching Rate (%),1.5042735042735043
+Monthly Manual Hours Saved,254.11967311919443
+Annual Manual Hours Saved,3049.436077430333
+Manual Workload Reduction (%),18.666241225271214

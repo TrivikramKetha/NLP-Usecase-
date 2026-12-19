@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+
+# CatBoost temporary files
+catboost_info/
+
+
+# Large intermediate files
+*.npz
+training_candidate_features.csv
+validation_candidate_features.csv
+test_candidate_features.csv
+pending_candidate_features.csv
+
+# Temporary files
+*.log
+*.tmp

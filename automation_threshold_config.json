@@ -1,0 +1,11 @@
+{
+    "optimal_threshold": 0.8375228171026359,
+    "automation_enabled": true,
+    "maximum_error_rate_percentage": 2.0,
+    "validation_coverage_percentage": 18.73057418616064,
+    "validation_error_rate_percentage": 1.9962570180910792,
+    "test_requirement_met": true,
+    "deployment_ready": true,
+    "test_coverage_percentage": 18.666241225271218,
+    "test_error_rate_percentage": 1.5042735042735043
+}

@@ -1,0 +1,21 @@
+Deliverable,Status,Size (KB)
+ollama_llama32_results.csv,Available,372.23
+gemini_llm_results.csv,Available,205.16
+llm_attribute_evaluation.csv,Available,0.75
+llm_performance_comparison.csv,Available,0.42
+attribute_extraction_comparison.csv,Available,1.12
+catboost_product_matcher.cbm,Available,569.21
+model_features.json,Available,0.96
+catboost_classification_metrics.csv,Available,0.2
+product_matcher_comparison.csv,Available,0.2
+final_test_model_comparison.csv,Available,0.2
+catboost_feature_importance.csv,Available,1.43
+incorrect_matching_analysis.csv,Available,2655.72
+confidence_threshold_evaluation.csv,Available,3373.32
+automation_threshold_config.json,Available,0.41
+automation_performance_comparison.csv,Available,0.21
+business_impact_analysis.csv,Available,0.55
+final_kpi_dashboard.csv,Available,0.67
+final_business_findings.json,Available,0.94
+pending_detailed_routing_results.csv,Available,2614.89
+MUC03_Pending_Predictions.csv,Available,654.71

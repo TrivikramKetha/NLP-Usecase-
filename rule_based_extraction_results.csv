@@ -1,0 +1,1001 @@
+record_id,valid_json,actual_product_type,predicted_product_type,actual_material,predicted_material,actual_size,predicted_size,actual_length,predicted_length,actual_grade,predicted_grade,actual_finish,predicted_finish
+0,True,Coupling,NOT STATED,Black Iron,NOT STATED,2 in NPT,NOT STATED,NOT STATED,2 in,150 PSI,150 psi,NOT STATED,NOT STATED
+1,True,Hex Cap Screw,hexagonal cap screw,Steel,NOT STATED,3/4-10,1,1-1/4 in,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+2,True,Jobber Drill Bit,NOT STATED,Cobalt,cobalt,16/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+3,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,3/8-16,NOT STATED,2 in,NOT STATED,18-8,18-8,Plain,NOT STATED
+4,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,5 in,5 in,5 in,NOT STATED,NOT STATED,Yellow Zinc,NOT STATED
+5,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,steel,M16x2.0,m16 x 2.0,50 mm,50 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+6,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Indoor/Outdoor,indoor/outdoor
+7,True,O-Ring,o-ring,Buna-N,NOT STATED,-029,-029,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+8,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,NOT STATED,40 mm,40 mm,Class 8.8,NOT STATED,Black Oxide,NOT STATED
+9,True,Sheet Metal Screw,sheet metal screw,Steel,NOT STATED,#10,#10,NOT STATED,NOT STATED,Pan Head Phillips,pan head phillips,Plain,plain
+10,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,3-1/2 in,5 in,NOT STATED,NOT STATED,Plain,NOT STATED
+11,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M6x1.0,m6 x 1.0,25 mm,NOT STATED,Class 10.9,NOT STATED,Plain,plain
+12,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+13,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,M10x1.5,m10 x 1.5,16 mm,16 mm,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+14,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+15,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,2-1/2 in,3/8 in,Grade 5,grade 5,Zinc Plated,NOT STATED
+16,True,Hex Cap Screw,hexagonal cap screw,Steel,NOT STATED,7/16-14,NOT STATED,2-1/2 in,5 in,Grade 5,NOT STATED,Yellow Zinc,NOT STATED
+17,True,Hex Flange Bolt,NOT STATED,Steel,steel,M24x3.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+18,True,Flap Disc,flap disc,Zirconia,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,60 Grit,60 grit,NOT STATED,NOT STATED
+19,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,M16x2.0,m16 x 2.0,20 mm,20 mm,Class 10.9,class 10.9,Zinc Plated,zinc plated
+20,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/8-16,5 in,5 in,5 in,Grade 8,grade 8,Black Oxide,NOT STATED
+21,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,11 in,11 in,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+22,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,m12 x 1.75,35 mm,NOT STATED,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+23,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+24,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+25,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,indoor/outdoor
+26,True,Flap Disc,NOT STATED,Zirconia,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+27,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,5/8-11,NOT STATED,1 in,1 in,Grade 5,NOT STATED,Plain,plain
+28,True,O-Ring,o-ring,EPDM,epdm,-023,-023,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+29,True,Threaded Rod,NOT STATED,Alloy Steel,alloy steel,#10-24,#10,72 in,72 in,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+30,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+31,True,Hex Nut,hexagonal nut,Steel,steel,3/8-16,3/8-16,NOT STATED,NOT STATED,Grade 2,NOT STATED,Plain,plain
+32,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+33,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,NOT STATED
+34,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,1/4,3 in,NOT STATED,Grade 2,grade 2,Hot-Dip Galvanized,NOT STATED
+35,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,5/8-11,5/8-11,2 in,2 in,Grade 2,grade 2,Plain,plain
+36,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,NOT STATED,NOT STATED,Black Oxide,black oxide
+37,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+38,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,NOT STATED,NOT STATED
+39,True,Flat Washer,NOT STATED,Stainless 18-8,NOT STATED,7/16,7/16,NOT STATED,NOT STATED,NOT STATED,18-8,Plain,NOT STATED
+40,True,Flat Washer,NOT STATED,NOT STATED,NOT STATED,1,1,NOT STATED,NOT STATED,SAE,sae,Plain,NOT STATED
+41,True,Flap Disc,flap disc,Ceramic,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+42,True,Hex Cap Screw,NOT STATED,Steel,steel,1/2-13,NOT STATED,1/2 in,5 in,Grade 2,grade 2,Hot-Dip Galvanized,NOT STATED
+43,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,black oxide
+44,True,Jobber Drill Bit,jobber drill bit,Cobalt,cobalt,28/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+45,True,Threaded Rod,NOT STATED,NOT STATED,NOT STATED,M14x2.0,m14,2000 mm,NOT STATED,Class 10.9,NOT STATED,Zinc Plated,NOT STATED
+46,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+47,True,O-Ring,o-ring,EPDM,epdm,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+48,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Natural,natural
+49,True,Wire Connector,NOT STATED,Nylon,nylon,Spade Terminal #8,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Blue,blue
+50,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,1/2-13,1/2-13,2 in,NOT STATED,Grade 2,NOT STATED,Black Oxide,NOT STATED
+51,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,#10-24,NOT STATED,1-1/2 in,NOT STATED,316,316,Plain,NOT STATED
+52,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Indoor/Outdoor,indoor/outdoor
+53,True,Worm Gear Hose Clamp,NOT STATED,Zinc Plated Steel,steel,21-38 mm,21-38 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+54,True,Carriage Bolt,NOT STATED,Steel,steel,#10-24,NOT STATED,1-1/4 in,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+55,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,5 in,5 in,NOT STATED,5 in,60 Grit,60 grit,Type 29,type 29
+56,True,Flap Disc,flap disc,Ceramic,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,120 Grit,120 grit,Type 29,type 29
+57,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Indoor/Outdoor,indoor/outdoor
+58,True,Grinding Wheel,NOT STATED,Zirconia,zirconia,180 mm,180 mm,3 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+59,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,NOT STATED
+60,True,Carriage Bolt,NOT STATED,Steel,steel,1/4-20,NOT STATED,1-3/4 in,1-3/4 in,Grade 2,grade 2,Black Oxide,NOT STATED
+61,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+62,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,7/16-14,NOT STATED,6 in,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+63,True,Cable Tie,cable tie,Nylon 6/6,nylon 6/6,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+64,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+65,True,Hex Nut,hexagonal nut,Steel,steel,1/2-13,1/2-13,NOT STATED,NOT STATED,Grade 5,grade 5,Zinc Plated,zinc plated
+66,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+67,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M10x1.5,NOT STATED,100 mm,100 mm,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+68,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,2XL,2xl,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black,black
+69,True,Nylon Insert Lock Nut,NOT STATED,NOT STATED,NOT STATED,1/4-20,1,NOT STATED,NOT STATED,Grade 8,grade 8,Black Oxide,black oxide
+70,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+71,True,O-Ring,o-ring,EPDM,epdm,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+72,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,6.5 mm,6.5 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+73,True,Wood Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1-1/4 in,NOT STATED,Flat Head Phillips,flat head phillips,Plain,NOT STATED
+74,True,Hex Flange Bolt,NOT STATED,Steel,steel,M12x1.75,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Zinc Plated,NOT STATED
+75,True,Hex Flange Bolt,NOT STATED,Steel,steel,M20x2.5,m20 x 2.5,60 mm,60 mm,Class 8.8,NOT STATED,Yellow Zinc,NOT STATED
+76,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+77,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+78,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Indoor/Outdoor,indoor/outdoor
+79,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,NOT STATED,NOT STATED
+80,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,NOT STATED,316,316,Plain,NOT STATED
+81,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,NOT STATED,60 mm,60 mm,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+82,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M16x2.0,NOT STATED,12 mm,12 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+83,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/4-10,1,1-1/2 in,NOT STATED,Grade 5,NOT STATED,Plain,plain
+84,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,m14,100 mm,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+85,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m10 x 1.5,40 mm,NOT STATED,Class 12.9,NOT STATED,Plain,NOT STATED
+86,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,5/8-11,NOT STATED,1-1/2 in,1-1/2 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+87,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+88,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,#10-24,NOT STATED,1 in,1 in,Grade 5,grade 5,NOT STATED,NOT STATED
+89,True,Hex Flange Bolt,NOT STATED,Steel,steel,M12x1.75,m12 x 1.75,50 mm,50 mm,Class 10.9,NOT STATED,Plain,NOT STATED
+90,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Clear,clear
+91,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,1-8,1-8,1 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+92,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,60 Grit,60 grit,Type 29,type 29
+93,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,5/16-18,NOT STATED,1/2 in,1/2 in,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+94,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,NOT STATED,NOT STATED
+95,True,Hex Cap Screw,NOT STATED,Steel,steel,#10-24,#10,1/2 in,2 in,Grade 2,NOT STATED,NOT STATED,NOT STATED
+96,True,Threaded Rod,NOT STATED,Alloy Steel,alloy steel,M14x2.0,m14,NOT STATED,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+97,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M10x1.5,NOT STATED,70 mm,70 mm,A2,a2,Plain,NOT STATED
+98,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M16x2.0,m16,80 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+99,True,Safety Glasses,safety glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,indoor/outdoor
+100,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,3/4-10,NOT STATED,5 in,5 in,Grade 8,NOT STATED,NOT STATED,NOT STATED
+101,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M5x0.8,m5,30 mm,30 mm,Class 8.8,NOT STATED,Yellow Zinc,NOT STATED
+102,True,Square End Mill,NOT STATED,Carbide,carbide,6 mm,6 mm,NOT STATED,6 mm,4 Flute,4 flute,TiAlN Coated,NOT STATED
+103,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,NOT STATED
+104,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M20x2.5,m20,60 mm,60 mm,NOT STATED,NOT STATED,Plain,plain
+105,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M14x2.0,m14 x 2.0,35 mm,NOT STATED,NOT STATED,NOT STATED,Yellow Zinc,NOT STATED
+106,True,Threaded Rod,threaded rod,NOT STATED,NOT STATED,1/4-20,1,36 in,36 in,Grade 2,grade 2,Yellow Zinc,NOT STATED
+107,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+108,True,Carriage Bolt,NOT STATED,Alloy Steel,NOT STATED,1-8,1,6 in,NOT STATED,Grade 8,NOT STATED,NOT STATED,NOT STATED
+109,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,NOT STATED,1/2-13,NOT STATED,3/4 in,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+110,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,8 mm,8 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+111,True,Sheet Metal Screw,sheet metal screw,Steel,steel,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+112,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+113,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,m,100 mm,NOT STATED,Class 12.9,NOT STATED,Black Oxide,black oxide
+114,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+115,True,Jobber Drill Bit,NOT STATED,HSS,hss,10 mm,NOT STATED,NOT STATED,10 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+116,True,Square End Mill,NOT STATED,HSS,hss,3/4 in,NOT STATED,NOT STATED,3/4 in,4 Flute,4 flute,Uncoated,uncoated
+117,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,NOT STATED,7/16-14,NOT STATED,1-1/4 in,1-1/4 in,18-8,18-8,Plain,NOT STATED
+118,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M5x0.8,NOT STATED,12 mm,12 mm,A2,a2,Plain,NOT STATED
+119,True,Square End Mill,NOT STATED,HSS,hss,1/4 in,1/4 in,NOT STATED,1/4 in,4 Flute,4 flute,Uncoated,uncoated
+120,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,3/8-16,NOT STATED,5 in,5 in,Grade 5,grade 5,Plain,plain
+121,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+122,True,O-Ring,NOT STATED,Silicone,silicone,-009,-009,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+123,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,NOT STATED,NOT STATED
+124,True,Flap Disc,NOT STATED,NOT STATED,NOT STATED,180 mm,180 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+125,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,NOT STATED,NOT STATED,316,316,Plain,plain
+126,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,M10x1.5,m10 x 1.5,16 mm,16 mm,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+127,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Indoor/Outdoor,indoor/outdoor
+128,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M24x3.0,m,25 mm,25 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+129,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M24x3.0,m,25 mm,25 mm,A4,a4,Plain,NOT STATED
+130,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,5/16-18,NOT STATED,3-1/2 in,NOT STATED,Grade 8,NOT STATED,Plain,NOT STATED
+131,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,12 mm,12 mm,NOT STATED,12 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+132,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/4 in NPT,NOT STATED,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+133,True,Grinding Wheel,NOT STATED,Zirconia,zirconia,125 mm,125 mm,1/4 in,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+134,True,Square End Mill,NOT STATED,HSS,hss,3/4 in,3/4 in,NOT STATED,3/4 in,2 Flute,2 flute,TiAlN Coated,NOT STATED
+135,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M8x1.25,m8,16 mm,16 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+136,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,5/16-18,NOT STATED,2-1/2 in,2-1/2 in,NOT STATED,NOT STATED,Hot-Dip Galvanized,NOT STATED
+137,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M5x0.8,m5,60 mm,60 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+138,True,O-Ring,o-ring,EPDM,epdm,-028,-028,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+139,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,1-1/4 in,NOT STATED,Grade 2,NOT STATED,Black Oxide,NOT STATED
+140,True,Coupling,NOT STATED,Black Iron,black iron,1/4 in NPT,1/4 in npt,NOT STATED,1/4 in,150 PSI,150 psi,NOT STATED,black
+141,True,JIC 90 Degree Elbow Adapter,NOT STATED,Steel,steel,-6 JIC x 1/2 NPT,-6 jic x 1/2 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+142,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Red,red
+143,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,NOT STATED,NOT STATED,Grade 5,grade 5,Yellow Zinc,NOT STATED
+144,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,8 in,8 in,NOT STATED,NOT STATED,18 lb,18 lb,NOT STATED,NOT STATED
+145,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Indoor/Outdoor,indoor/outdoor
+146,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+147,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,2XL,2xl,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+148,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+149,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+150,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,1/4,2 in,NOT STATED,Grade 2,grade 2,Zinc Plated,NOT STATED
+151,True,Square End Mill,NOT STATED,NOT STATED,NOT STATED,1/4 in,1/4 in,NOT STATED,1/4 in,2 Flute,2 flute,TiAlN Coated,NOT STATED
+152,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,6.5 mm,6.5 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+153,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,4 mil,4 mil,NOT STATED,NOT STATED
+154,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Yellow,yellow
+155,True,Wire Connector,NOT STATED,NOT STATED,NOT STATED,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Blue,blue
+156,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,NOT STATED,NOT STATED
+157,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,1-3/4 in,NOT STATED,Grade 2,grade 2,NOT STATED,NOT STATED
+158,True,Flap Disc,flap disc,Aluminum Oxide,aluminum oxide,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+159,True,Socket Head Cap Screw,socket head cap screw,NOT STATED,NOT STATED,M10x1.5,m10,70 mm,70 mm,A2,a2,Plain,NOT STATED
+160,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,plain
+161,True,Carriage Bolt,NOT STATED,Steel,steel,5/16-18,NOT STATED,4 in,4 in,Grade 2,NOT STATED,Black Oxide,NOT STATED
+162,True,Jobber Drill Bit,NOT STATED,Carbide,carbide,8/64 in,8/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+163,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,m12,60 mm,60 mm,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+164,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+165,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+166,True,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+167,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Smoke,NOT STATED
+168,True,Hex Cap Screw,hexagonal cap screw,Stainless 316,stainless 316,M16x2.0,m16 x 2.0,50 mm,50 mm,A4,NOT STATED,Plain,plain
+169,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,1/4-20,1,1-1/4 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+170,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+171,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M10x1.5,m,20 mm,20 mm,Class 8.8,NOT STATED,Plain,NOT STATED
+172,True,JIC Straight Adapter,NOT STATED,NOT STATED,NOT STATED,-6 JIC x 1/4 NPT,-6 jic x 1/4 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,zinc plated
+173,True,Flat Washer,NOT STATED,Steel,NOT STATED,M12,m12,NOT STATED,NOT STATED,DIN 125,din 125,NOT STATED,NOT STATED
+174,True,Self-Drilling Screw,self-drilling screw,Steel,steel,#8,#8,2 in,2 in,Flat Head Phillips,flat head phillips,Zinc Plated,zinc plated
+175,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,NOT STATED,NOT STATED
+176,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,100 mm,100 mm,NOT STATED,100 mm,50 lb,50 lb,Natural,NOT STATED
+177,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+178,True,JIC 90 Degree Elbow Adapter,NOT STATED,NOT STATED,NOT STATED,-12 JIC x 3/8 NPT,-12 jic x 3/8 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+179,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,black oxide
+180,True,Cable Tie,cable tie,Nylon 6/6,nylon,6 in,6 in,NOT STATED,6 in,40 lb,40 lb,Natural,NOT STATED
+181,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+182,True,Flap Disc,NOT STATED,Ceramic,ceramic,5 in,5 in,NOT STATED,5 in,120 Grit,120 grit,NOT STATED,NOT STATED
+183,True,Hex Cap Screw,NOT STATED,Steel,steel,3/4-10,NOT STATED,1-1/4 in,NOT STATED,Grade 8,grade 8,Zinc Plated,NOT STATED
+184,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M10x1.5,NOT STATED,12 mm,12 mm,Class 8.8,NOT STATED,Yellow Zinc,yellow zinc
+185,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+186,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M20x2.5,m20 x 2.5,60 mm,60 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+187,True,O-Ring,o-ring,Silicone,silicone,-030,-030,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+188,True,Socket Head Cap Screw,socket head cap screw,Alloy Steel,NOT STATED,M24x3.0,m24 x 3.0,50 mm,50 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+189,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+190,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+191,True,Socket Head Cap Screw,socket head cap screw,Stainless 18-8,NOT STATED,M10x1.5,m,70 mm,70 mm,A2,a2,Plain,NOT STATED
+192,True,Split Lock Washer,split lock washer,Stainless 316,stainless 316,M8,m8,NOT STATED,NOT STATED,A4,NOT STATED,Plain,plain
+193,True,Hex Flange Bolt,NOT STATED,Steel,steel,7/16-14,NOT STATED,3-1/2 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+194,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,plain
+195,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,NOT STATED,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+196,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+197,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,5/8-11,5/8,6 in,NOT STATED,Grade 2,NOT STATED,NOT STATED,NOT STATED
+198,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,1-1/4 in,1-1/4 in,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+199,True,Worm Gear Hose Clamp,NOT STATED,Stainless 304,NOT STATED,21-38 mm,21-38 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+200,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,120 Grit,120 grit,Type 29,type 29
+201,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+202,True,90 Degree Elbow,NOT STATED,Stainless 316,NOT STATED,2 in NPT,2 in npt,NOT STATED,2 in,150 PSI,150 psi,NOT STATED,NOT STATED
+203,True,Socket Head Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,1/2,NOT STATED,NOT STATED,316,316,Plain,NOT STATED
+204,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,NOT STATED,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+205,True,Jobber Drill Bit,NOT STATED,Carbide,carbide,22/64 in,22/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+206,True,Carriage Bolt,carriage bolt,NOT STATED,NOT STATED,5/8-11,NOT STATED,3-1/2 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+207,True,Jobber Drill Bit,NOT STATED,Cobalt,cobalt,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+208,True,Carriage Bolt,NOT STATED,Steel,steel,3/4-10,NOT STATED,5 in,5 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+209,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M8x1.25,NOT STATED,16 mm,16 mm,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+210,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+211,True,Sheet Metal Screw,sheet metal screw,NOT STATED,NOT STATED,#10,NOT STATED,1-1/4 in,NOT STATED,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+212,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,5 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+213,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Indoor/Outdoor,indoor/outdoor
+214,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,1/2-13,1/2,2 in,2 in,18-8,18-8,NOT STATED,NOT STATED
+215,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,2 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+216,True,Hex Nipple,NOT STATED,Stainless 316,NOT STATED,1/4 in NPT,1/4 in npt,NOT STATED,1/4 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+217,True,Jobber Drill Bit,NOT STATED,HSS,steel,24/64 in,24/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+218,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,1/4-20,NOT STATED,1-1/4 in,1/4 in,Grade 5,grade 5,NOT STATED,NOT STATED
+219,True,O-Ring,o-ring,NOT STATED,NOT STATED,-032,-032,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+220,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+221,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,m14,NOT STATED,NOT STATED,Class 10.9,NOT STATED,Black Oxide,black oxide
+222,True,Hex Cap Screw,NOT STATED,Steel,steel,1/4-20,NOT STATED,1/2 in,5 in,Grade 2,grade 2,Yellow Zinc,NOT STATED
+223,True,Wire Connector,NOT STATED,Nylon,nylon,Butt Splice,butt splice,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Red,red
+224,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M8x1.25,m,35 mm,35 mm,A2,NOT STATED,Plain,plain
+225,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+226,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Red,red
+227,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/4-10,NOT STATED,1-3/4 in,1-3/4 in,Grade 8,NOT STATED,Plain,NOT STATED
+228,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,5 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+229,True,O-Ring,o-ring,Viton,viton,-029,-029,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+230,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Amber,amber
+231,True,Carriage Bolt,NOT STATED,Stainless 18-8,steel,1/2-13,NOT STATED,3 in,3 in,18-8,18-8,NOT STATED,NOT STATED
+232,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,#10,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,plain
+233,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,1 in,1 in,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+234,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,5/16-18,NOT STATED,2-1/2 in,2-1/2 in,Grade 5,grade 5,Black Oxide,NOT STATED
+235,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+236,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M12x1.75,m12,25 mm,25 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+237,True,O-Ring,o-ring,NOT STATED,NOT STATED,-006,-006,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+238,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M5x0.8,NOT STATED,12 mm,12 mm,NOT STATED,NOT STATED,Plain,NOT STATED
+239,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/4-20,1,1 in,1 in,Grade 8,grade 8,Plain,NOT STATED
+240,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+241,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+242,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Amber,amber
+243,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+244,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+245,True,Cable Tie,cable tie,Nylon 6/6,nylon 6/6,300 mm,300 mm,NOT STATED,NOT STATED,50 lb,50 lb,Natural,natural
+246,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,100 mm,100 mm,NOT STATED,100 mm,40 lb,40 lb,Black,black
+247,True,Grinding Wheel,NOT STATED,Zirconia,zirconia,4-1/2 in,NOT STATED,3 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+248,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,14 in,14 in,NOT STATED,NOT STATED,18 lb,18 lb,Black,black
+249,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,40 Grit,40 grit,Type 29,type 29
+250,True,Socket Head Cap Screw,socket head cap screw,Stainless 18-8,NOT STATED,M10x1.5,NOT STATED,70 mm,70 mm,NOT STATED,NOT STATED,Plain,plain
+251,True,Threaded Rod,threaded rod,Alloy Steel,alloy steel,M10x1.5,NOT STATED,2000 mm,2000 mm,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+252,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,5/8-11,NOT STATED,1-3/4 in,1-3/4 in,Grade 2,NOT STATED,Plain,plain
+253,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M24x3.0,m24 x 3.0,70 mm,70 mm,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+254,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-4 JIC x 1 NPT,-4 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Plain,NOT STATED
+255,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M16x2.0,NOT STATED,12 mm,12 mm,Class 12.9,NOT STATED,Plain,plain
+256,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,5 in,1/2 in,5 in,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+257,True,Square End Mill,NOT STATED,Carbide,NOT STATED,8 mm,8 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+258,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Spade Terminal #8,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,NOT STATED,NOT STATED
+259,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/16-18,NOT STATED,1-1/4 in,1-1/4 in,Grade 2,NOT STATED,NOT STATED,NOT STATED
+260,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M8x1.25,NOT STATED,12 mm,12 mm,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+261,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+262,True,Hex Flange Bolt,NOT STATED,Steel,steel,1-8,1,1 in,1 in,Grade 5,NOT STATED,Black Oxide,NOT STATED
+263,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,4 mil,4 mil,Blue,blue
+264,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,32/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+265,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,nitrile,M,m,NOT STATED,NOT STATED,8 mil,8 mil,Blue,blue
+266,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,m14,100 mm,NOT STATED,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+267,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M5x0.8,m5,50 mm,NOT STATED,NOT STATED,NOT STATED,Yellow Zinc,NOT STATED
+268,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,5/16-18,NOT STATED,6 in,6 in,18-8,18-8,Plain,NOT STATED
+269,True,Flap Disc,NOT STATED,Ceramic,ceramic,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+270,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+271,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,1/4-20,NOT STATED,1-1/4 in,NOT STATED,Grade 8,NOT STATED,Black Oxide,NOT STATED
+272,True,Wire Connector,NOT STATED,NOT STATED,NOT STATED,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,NOT STATED,NOT STATED
+273,True,Carriage Bolt,carriage bolt,Steel,steel,1-8,1-8,NOT STATED,NOT STATED,Grade 8,NOT STATED,Black Oxide,NOT STATED
+274,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,#10,1/2 in,NOT STATED,Pan Head Phillips,NOT STATED,Plain,NOT STATED
+275,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,6 in,6 in,18-8,18-8,Plain,plain
+276,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,100 mm,100 mm,NOT STATED,100 mm,NOT STATED,NOT STATED,Black,black
+277,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,28/64 in,28/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+278,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,3/4-10,NOT STATED,2-1/2 in,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+279,True,Socket Head Cap Screw,socket head cap screw,NOT STATED,NOT STATED,5/8-11,NOT STATED,1 in,NOT STATED,316,316,Plain,NOT STATED
+280,True,Flap Disc,NOT STATED,Zirconia,zirconia,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+281,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M8x1.25,m8,20 mm,20 mm,Class 8.8,NOT STATED,Zinc Plated,zinc plated
+282,True,Jobber Drill Bit,NOT STATED,Carbide,carbide,28/64 in,28/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+283,True,Hex Nut,hexagonal nut,Alloy Steel,alloy steel,1-8,1-8,NOT STATED,NOT STATED,Grade 8,NOT STATED,Plain,NOT STATED
+284,True,90 Degree Elbow,NOT STATED,Stainless 316,NOT STATED,2 in NPT,2 in npt,NOT STATED,2 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+285,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/8-16,3/8,2 in,NOT STATED,Grade 8,grade 8,Zinc Plated,NOT STATED
+286,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1-8,NOT STATED,1-1/4 in,1-1/4 in,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+287,True,Hex Flange Bolt,NOT STATED,Steel,steel,M24x3.0,m24 x 3.0,100 mm,NOT STATED,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+288,True,Tee,tee,Stainless 316,NOT STATED,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+289,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/4-10,3/4,4 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+290,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,m,30 mm,30 mm,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+291,True,Square End Mill,NOT STATED,HSS,steel,1/2 in,1/2 in,NOT STATED,1/2 in,4 Flute,4 flute,NOT STATED,NOT STATED
+292,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,m12 x 1.75,60 mm,60 mm,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+293,True,Nylon Insert Lock Nut,NOT STATED,NOT STATED,NOT STATED,7/16-14,7/16,NOT STATED,NOT STATED,Grade 5,NOT STATED,Yellow Zinc,NOT STATED
+294,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,NOT STATED
+295,True,Hex Flange Bolt,NOT STATED,Steel,steel,M6x1.0,m6 x 1.0,20 mm,NOT STATED,Class 8.8,NOT STATED,Plain,NOT STATED
+296,True,Tee,tee,Brass,brass,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+297,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M5x0.8,m5,40 mm,40 mm,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+298,True,Jobber Drill Bit,jobber drill bit,Cobalt,cobalt,22/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+299,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,1/2-13,1,1 in,NOT STATED,Grade 8,NOT STATED,Black Oxide,black oxide
+300,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,100 mm,100 mm,NOT STATED,100 mm,18 lb,18 lb,Natural,natural
+301,True,Hex Cap Screw,NOT STATED,Steel,steel,1-8,NOT STATED,1-1/4 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+302,True,O-Ring,NOT STATED,EPDM,epdm,-023,-023,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+303,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,NOT STATED,NOT STATED
+304,True,Nylon Insert Lock Nut,NOT STATED,Alloy Steel,alloy steel,3/8-16,NOT STATED,NOT STATED,NOT STATED,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+305,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,5/16-18,NOT STATED,5 in,5 in,Grade 2,grade 2,Yellow Zinc,yellow zinc
+306,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,#10-24,NOT STATED,1-3/4 in,NOT STATED,Grade 8,grade 8,Hot-Dip Galvanized,NOT STATED
+307,True,Cable Tie,cable tie,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+308,True,Threaded Rod,NOT STATED,NOT STATED,NOT STATED,3/4-10,3/4 in,36 in,NOT STATED,Grade 2,NOT STATED,NOT STATED,NOT STATED
+309,True,JIC 90 Degree Elbow Adapter,NOT STATED,NOT STATED,NOT STATED,-10 JIC x 1 NPT,-10 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+310,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M24x3.0,m,16 mm,16 mm,Class 10.9,NOT STATED,Black Oxide,black oxide
+311,True,JIC 90 Degree Elbow Adapter,NOT STATED,NOT STATED,NOT STATED,-8 JIC x 1 NPT,-8 jic x 1 npt,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+312,True,Grinding Wheel,NOT STATED,NOT STATED,NOT STATED,4-1/2 in,4-1/2 in,3 mm,1/2 in,NOT STATED,NOT STATED,Type 27,type 27
+313,True,JIC Straight Adapter,NOT STATED,NOT STATED,NOT STATED,-12 JIC x 1/2 NPT,NOT STATED,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,zinc plated
+314,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m10,NOT STATED,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+315,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,1-8,NOT STATED,1-1/4 in,1-1/4 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+316,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Spade Terminal #8,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,NOT STATED,NOT STATED
+317,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,3/8-16,3/8 in,3 in,NOT STATED,316,316,Plain,NOT STATED
+318,True,Square End Mill,NOT STATED,Carbide,carbide,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+319,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M16x2.0,NOT STATED,12 mm,12 mm,Class 12.9,NOT STATED,Plain,plain
+320,True,Cable Tie,cable tie,Nylon 6/6,nylon 6/6,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+321,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,5/16-18,NOT STATED,1-1/2 in,5 in,Grade 5,NOT STATED,Plain,plain
+322,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,14 in,14 in,NOT STATED,NOT STATED,18 lb,18 lb,NOT STATED,NOT STATED
+323,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,1/4-20,NOT STATED,1-3/4 in,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+324,True,90 Degree Elbow,NOT STATED,Stainless 316,NOT STATED,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,NOT STATED,NOT STATED,NOT STATED
+325,True,Tee,tee,Brass,brass,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+326,True,Hex Nipple,hexagonal nipple,Stainless 316,NOT STATED,1/4 in NPT,1/4 in npt,NOT STATED,1/4 in,150 PSI,NOT STATED,NOT STATED,NOT STATED
+327,True,O-Ring,o-ring,EPDM,epdm,-030,-030,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+328,True,Square End Mill,NOT STATED,HSS,steel,6 mm,6 mm,NOT STATED,6 mm,4 Flute,4 flute,Uncoated,uncoated
+329,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Smoke,smoke
+330,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,5/16-18,5/16,6 in,NOT STATED,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+331,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+332,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+333,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,8 mil,8 mil,Black,black
+334,True,Hex Cap Screw,NOT STATED,Steel,steel,1-8,NOT STATED,1-1/2 in,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+335,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,14 in,14 in,NOT STATED,NOT STATED,18 lb,18 lb,Black,black
+336,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+337,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+338,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,1-8,NOT STATED,1-1/4 in,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+339,True,Square End Mill,NOT STATED,Carbide,carbide,3/8 in,3/8 in,NOT STATED,3/8 in,NOT STATED,NOT STATED,TiAlN Coated,NOT STATED
+340,True,Carriage Bolt,carriage bolt,NOT STATED,NOT STATED,5/16-18,NOT STATED,1/2 in,NOT STATED,Grade 2,NOT STATED,Yellow Zinc,NOT STATED
+341,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,120 lb,120 lb,Black,black
+342,True,Carriage Bolt,NOT STATED,Steel,steel,#10-24,#10,2 in,2 in,Grade 5,NOT STATED,Black Oxide,NOT STATED
+343,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,NOT STATED,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+344,True,Threaded Rod,NOT STATED,Alloy Steel,alloy steel,M16x2.0,m16 x 2.0,1000 mm,1000 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+345,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,m14 x 2.0,60 mm,60 mm,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+346,True,O-Ring,o-ring,EPDM,epdm,-016,-016,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+347,True,Flap Disc,NOT STATED,Ceramic,ceramic,115 mm,115 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+348,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+349,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,3/8-16,1/2,1/2 in,NOT STATED,Grade 2,NOT STATED,Plain,NOT STATED
+350,True,Square End Mill,NOT STATED,Carbide,carbide,1/4 in,1/4 in,NOT STATED,1/4 in,2 Flute,2 flute,TiAlN Coated,NOT STATED
+351,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+352,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m,80 mm,80 mm,Class 10.9,NOT STATED,Plain,NOT STATED
+353,True,O-Ring,o-ring,Buna-N,NOT STATED,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+354,True,Carriage Bolt,carriage bolt,NOT STATED,NOT STATED,5/8-11,5 in,3-1/2 in,5 in,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+355,True,Carriage Bolt,NOT STATED,Steel,steel,7/16-14,7/16,2 in,NOT STATED,NOT STATED,NOT STATED,Plain,plain
+356,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,20/64 in,20/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+357,True,O-Ring,NOT STATED,Viton,viton,-029,-029,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+358,True,O-Ring,NOT STATED,EPDM,epdm,-016,-016,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+359,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M14x2.0,m,16 mm,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+360,True,Threaded Rod,NOT STATED,NOT STATED,NOT STATED,1-8,1,72 in,NOT STATED,Grade 2,grade 2,Plain,NOT STATED
+361,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,5/8-11,NOT STATED,3-1/2 in,1/2 in,Grade 8,NOT STATED,Zinc Plated,zinc plated
+362,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,M14x2.0,NOT STATED,12 mm,12 mm,A4,NOT STATED,Plain,plain
+363,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+364,True,Square End Mill,NOT STATED,Carbide,carbide,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+365,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Smoke,smoke
+366,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M20x2.5,m20,25 mm,25 mm,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+367,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,#10-24,4 in,4 in,4 in,Grade 5,NOT STATED,Yellow Zinc,NOT STATED
+368,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,7/16-14,NOT STATED,1-1/2 in,1-1/2 in,Grade 2,NOT STATED,NOT STATED,NOT STATED
+369,True,Wire Connector,NOT STATED,NOT STATED,NOT STATED,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,NOT STATED,NOT STATED
+370,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,Purple,purple
+371,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,NOT STATED,NOT STATED
+372,True,Cable Tie,NOT STATED,NOT STATED,NOT STATED,14 in,14 in,NOT STATED,NOT STATED,40 lb,40 lb,NOT STATED,NOT STATED
+373,True,Jobber Drill Bit,NOT STATED,Cobalt,cobalt,8/64 in,8/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+374,True,Coupling,NOT STATED,Stainless 316,NOT STATED,3/8 in NPT,NOT STATED,NOT STATED,3/8 in,3000 PSI,NOT STATED,NOT STATED,NOT STATED
+375,True,Hex Nipple,NOT STATED,Brass,NOT STATED,3/8 in NPT,3/8 in npt,NOT STATED,3/8 in,150 PSI,150 psi,NOT STATED,NOT STATED
+376,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,10 mm,10 mm,NOT STATED,10 mm,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+377,True,Hex Flange Bolt,NOT STATED,Steel,steel,#10-24,NOT STATED,3-1/2 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+378,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Black,black
+379,True,Square End Mill,NOT STATED,HSS,hss,3/4 in,3/4 in,NOT STATED,3/4 in,4 Flute,4 flute,NOT STATED,NOT STATED
+380,True,Wood Screw,wood screw,Steel,NOT STATED,#12,NOT STATED,1 in,NOT STATED,Pan Head Phillips,pan head phillips,Zinc Plated,NOT STATED
+381,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,4 in,4 in,4 in,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+382,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M12x1.75,NOT STATED,60 mm,60 mm,A2,a2,NOT STATED,NOT STATED
+383,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Spade Terminal #8,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Blue,blue
+384,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m10 x 1.5,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+385,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+386,True,Socket Head Cap Screw,socket head cap screw,Stainless 316,stainless 316,7/16-14,NOT STATED,1/2 in,1/2 in,316,316,Plain,plain
+387,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,1,1 in,1 in,316,316,Plain,NOT STATED
+388,True,Nylon Insert Lock Nut,NOT STATED,Steel,NOT STATED,5/16-18,5/16,NOT STATED,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+389,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,3/4-10,3/4,5 in,NOT STATED,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+390,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,3/4-10,3/4 in,3 in,3/4 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+391,True,Carriage Bolt,carriage bolt,NOT STATED,NOT STATED,7/16-14,NOT STATED,1-1/2 in,5 in,Grade 2,grade 2,Black Oxide,NOT STATED
+392,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+393,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1-8,NOT STATED,6 in,6 in,Grade 2,NOT STATED,Plain,NOT STATED
+394,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Indoor/Outdoor,indoor/outdoor
+395,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Amber,amber
+396,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,3 in,3 in,Grade 5,grade 5,Hot-Dip Galvanized,NOT STATED
+397,True,Wire Connector,NOT STATED,Nylon,nylon,Butt Splice,butt splice,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Blue,blue
+398,True,Threaded Rod,threaded rod,Steel,steel,1/4-20,1/4,36 in,NOT STATED,Grade 2,NOT STATED,Zinc Plated,NOT STATED
+399,True,Carriage Bolt,carriage bolt,Steel,steel,#10-24,NOT STATED,1-1/2 in,1-1/2 in,Grade 2,grade 2,Zinc Plated,zinc plated
+400,True,Hex Flange Bolt,NOT STATED,Steel,steel,M6x1.0,m6 x 1.0,25 mm,25 mm,Class 8.8,NOT STATED,Yellow Zinc,yellow zinc
+401,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,5/16-18,5/16,3/4 in,NOT STATED,Grade 2,NOT STATED,Yellow Zinc,NOT STATED
+402,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,1/2 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+403,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,5/16-18,NOT STATED,3/4 in,3/4 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+404,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,200 mm,200 mm,NOT STATED,NOT STATED,40 lb,40 lb,Black,black
+405,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,m14 x 2.0,NOT STATED,NOT STATED,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+406,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,3/8-16,NOT STATED,2 in,2 in,Grade 5,NOT STATED,Black Oxide,NOT STATED
+407,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#12,NOT STATED,1-1/4 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+408,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M24x3.0,m,80 mm,80 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+409,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,Purple,purple
+410,True,JIC 90 Degree Elbow Adapter,NOT STATED,Steel,steel,-6 JIC x 1/2 NPT,-6 jic x 1/2 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+411,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,NOT STATED,NOT STATED
+412,True,O-Ring,NOT STATED,EPDM,epdm,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+413,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M10x1.5,m10,70 mm,70 mm,NOT STATED,NOT STATED,Zinc Plated,zinc plated
+414,True,Jobber Drill Bit,NOT STATED,HSS,steel,3 mm,3 mm,NOT STATED,3 mm,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+415,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+416,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,class 10.9,Black Oxide,black oxide
+417,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,5 in,5 in,NOT STATED,5 in,60 Grit,NOT STATED,Type 29,type 29
+418,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,nitrile,XL,xl,NOT STATED,NOT STATED,6 mil,6 mil,NOT STATED,NOT STATED
+419,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+420,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,200 mm,200 mm,NOT STATED,NOT STATED,50 lb,50 lb,Black,black
+421,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,2XL,2xl,NOT STATED,NOT STATED,6 mil,6 mil,NOT STATED,NOT STATED
+422,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,3/4 in,3/4 in,Grade 5,NOT STATED,NOT STATED,NOT STATED
+423,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+424,True,Hex Cap Screw,NOT STATED,Steel,steel,M10x1.5,m,16 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,yellow zinc
+425,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Clear,clear
+426,True,Socket Head Cap Screw,socket head cap screw,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,NOT STATED,NOT STATED,Plain,plain
+427,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#8,#8,NOT STATED,NOT STATED,Hex Washer Head,hexagonal washer head,Plain,NOT STATED
+428,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+429,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Red,red
+430,True,Flat Washer,flat washer,Alloy Steel,NOT STATED,#10,#10,NOT STATED,NOT STATED,Hardened,hardened,Black Oxide,black
+431,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M16x2.0,m16,70 mm,70 mm,Class 8.8,NOT STATED,Black Oxide,black oxide
+432,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/2-13,1,3/4 in,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+433,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,#10,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+434,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,m12 x 1.75,60 mm,NOT STATED,Class 8.8,NOT STATED,Zinc Plated,zinc plated
+435,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-6 JIC x 1/4 NPT,-6 jic x 1/4 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Plain,NOT STATED
+436,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,7/16-14,NOT STATED,5 in,5 in,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+437,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,1/4-20,NOT STATED,1/2 in,1/2 in,Grade 5,grade 5,Black Oxide,black oxide
+438,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M5x0.8,m5,50 mm,NOT STATED,Class 12.9,NOT STATED,Zinc Plated,NOT STATED
+439,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,4 in,4 in,NOT STATED,4 in,NOT STATED,NOT STATED,Natural,natural
+440,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+441,True,Hex Nut,hexagonal nut,Alloy Steel,alloy steel,1-8,1-8,NOT STATED,NOT STATED,Grade 8,NOT STATED,NOT STATED,NOT STATED
+442,True,Hex Cap Screw,NOT STATED,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Hot-Dip Galvanized,NOT STATED
+443,True,Hex Cap Screw,NOT STATED,Steel,steel,5/16-18,1/2,2-1/2 in,NOT STATED,Grade 2,grade 2,NOT STATED,NOT STATED
+444,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,3/4 in,1-3/4 in,3/4 in,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+445,True,Jobber Drill Bit,NOT STATED,HSS,steel,10/64 in,10/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+446,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,3/8-16,NOT STATED,1-3/4 in,1-3/4 in,Grade 8,NOT STATED,Plain,NOT STATED
+447,True,90 Degree Elbow,NOT STATED,Stainless 316,NOT STATED,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+448,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,M,m,NOT STATED,NOT STATED,4 mil,4 mil,Black,black
+449,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+450,True,Jobber Drill Bit,NOT STATED,HSS,hss,10 mm,NOT STATED,NOT STATED,10 mm,NOT STATED,NOT STATED,Bright,NOT STATED
+451,True,Hex Nut,hexagonal nut,Steel,steel,3/8-16,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Plain,plain
+452,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,4 in,4 in,Grade 5,grade 5,Zinc Plated,zinc plated
+453,True,Hex Flange Bolt,NOT STATED,Steel,steel,M6x1.0,m6 x 1.0,40 mm,40 mm,Class 10.9,NOT STATED,Plain,NOT STATED
+454,True,Split Lock Washer,NOT STATED,Alloy Steel,alloy steel,M24,m24,NOT STATED,NOT STATED,Hardened,NOT STATED,NOT STATED,NOT STATED
+455,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+456,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+457,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,NOT STATED,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+458,True,Hex Cap Screw,NOT STATED,Steel,steel,3/4-10,NOT STATED,6 in,6 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+459,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,1/2 in,1/2 in,1/2 in,Grade 8,NOT STATED,Black Oxide,black oxide
+460,True,Nylon Insert Lock Nut,NOT STATED,Alloy Steel,alloy steel,1-8,1-8,NOT STATED,NOT STATED,Grade 8,grade 8,NOT STATED,NOT STATED
+461,True,JIC 90 Degree Elbow Adapter,NOT STATED,Steel,steel,-10 JIC x 1 NPT,-10 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+462,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M8x1.25,m8 x 1.25,100 mm,NOT STATED,Class 12.9,NOT STATED,Plain,NOT STATED
+463,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+464,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,steel,M20x2.5,m20 x 2.5,35 mm,35 mm,NOT STATED,NOT STATED,Plain,NOT STATED
+465,True,Hex Nut,NOT STATED,Stainless 18-8,NOT STATED,M5x0.8,NOT STATED,NOT STATED,NOT STATED,A2,a2,Plain,NOT STATED
+466,True,Wood Screw,wood screw,Stainless 18-8,NOT STATED,#6,NOT STATED,1 in,NOT STATED,Flat Head Phillips,flat head phillips,Plain,plain
+467,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Clear,clear
+468,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1-8,1-8,5 in,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+469,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,5 in,5 in,NOT STATED,5 in,60 Grit,60 grit,NOT STATED,NOT STATED
+470,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,5/8,1 in,NOT STATED,316,316,Plain,plain
+471,True,Socket Head Cap Screw,socket head cap screw,Alloy Steel,alloy steel,5/8-11,5/8-11,3 in,3 in,Grade 8,grade 8,Black Oxide,black oxide
+472,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M8x1.25,m,12 mm,NOT STATED,Class 12.9,NOT STATED,Zinc Plated,NOT STATED
+473,True,Socket Head Cap Screw,socket head cap screw,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,NOT STATED
+474,True,Hex Flange Bolt,NOT STATED,Steel,steel,7/16-14,NOT STATED,5 in,5 in,Grade 2,NOT STATED,Zinc Plated,NOT STATED
+475,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+476,True,Grinding Wheel,NOT STATED,Aluminum Oxide,NOT STATED,125 mm,NOT STATED,3 mm,3 mm,NOT STATED,NOT STATED,Type 27,type 27
+477,True,O-Ring,NOT STATED,Viton,viton,-024,-024,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+478,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+479,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Smoke,smoke
+480,True,Hex Cap Screw,NOT STATED,Steel,steel,5/8-11,NOT STATED,1-1/4 in,NOT STATED,Grade 5,grade 5,Zinc Plated,NOT STATED
+481,True,Threaded Rod,NOT STATED,Steel,NOT STATED,3/8-16,3/8 in,36 in,NOT STATED,Grade 5,NOT STATED,Yellow Zinc,NOT STATED
+482,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,5/16-18,NOT STATED,5 in,NOT STATED,316,316,Plain,plain
+483,True,Hex Cap Screw,NOT STATED,Steel,steel,M10x1.5,m10 x 1.5,25 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+484,True,Hex Cap Screw,NOT STATED,Steel,steel,M16x2.0,m16,25 mm,25 mm,NOT STATED,NOT STATED,Yellow Zinc,NOT STATED
+485,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,m,100 mm,NOT STATED,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+486,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,5 in,5 in,NOT STATED,5 in,80 Grit,80 grit,Type 29,type 29
+487,True,Sheet Metal Screw,sheet metal screw,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+488,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M8x1.25,m8,20 mm,20 mm,Class 12.9,NOT STATED,Zinc Plated,NOT STATED
+489,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1/2 in,5 in,NOT STATED,NOT STATED,Plain,NOT STATED
+490,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,#10,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+491,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+492,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,1/2-13,NOT STATED,3-1/2 in,3-1/2 in,Grade 5,grade 5,Plain,plain
+493,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,50 lb,50 lb,Natural,natural
+494,True,Safety Glasses,safety glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+495,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/4 in,3/4 in,NOT STATED,3/4 in,2 Flute,2 flute,Uncoated,uncoated
+496,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,1/2-13,1/2,3 in,3 in,18-8,18-8,Plain,NOT STATED
+497,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Indoor/Outdoor,indoor/outdoor
+498,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M24x3.0,m24,20 mm,20 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+499,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,M12x1.75,m12 x 1.75,60 mm,60 mm,Class 8.8,class 8.8,Zinc Plated,zinc plated
+500,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+501,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M14x2.0,m14 x 2.0,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+502,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,1-8,NOT STATED,5 in,NOT STATED,Grade 8,NOT STATED,Black Oxide,NOT STATED
+503,True,O-Ring,NOT STATED,EPDM,epdm,-031,-031,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+504,True,Jobber Drill Bit,NOT STATED,HSS,hss,10 mm,10 mm,NOT STATED,10 mm,NOT STATED,NOT STATED,Bright,NOT STATED
+505,True,Flap Disc,NOT STATED,Zirconia,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+506,True,Flat Washer,flat washer,NOT STATED,NOT STATED,M5,m5,NOT STATED,NOT STATED,DIN 125,din 125,Hot-Dip Galvanized,NOT STATED
+507,True,Wood Screw,wood screw,NOT STATED,NOT STATED,#14,#14,3/4 in,NOT STATED,Pan Head Phillips,pan head phillips,Black Phosphate,NOT STATED
+508,True,Jobber Drill Bit,jobber drill bit,Carbide,carbide,28/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+509,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+510,True,Carriage Bolt,carriage bolt,Alloy Steel,alloy steel,1/2-13,1/2-13,3 in,3 in,Grade 8,grade 8,Zinc Plated,zinc plated
+511,True,Grinding Wheel,NOT STATED,Zirconia,NOT STATED,180 mm,180 mm,1/8 in,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+512,True,Hex Cap Screw,NOT STATED,Steel,steel,1/2-13,1,NOT STATED,NOT STATED,Grade 2,grade 2,Hot-Dip Galvanized,NOT STATED
+513,True,Hex Flange Bolt,NOT STATED,Steel,steel,1/4-20,NOT STATED,2-1/2 in,2-1/2 in,NOT STATED,NOT STATED,Yellow Zinc,yellow zinc
+514,True,O-Ring,o-ring,NOT STATED,NOT STATED,-015,-015,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+515,True,Carriage Bolt,NOT STATED,Alloy Steel,alloy steel,#10-24,1,1 in,1 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+516,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,NOT STATED
+517,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+518,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M5x0.8,m5,80 mm,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+519,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+520,True,Hex Nipple,NOT STATED,Brass,brass,3/4 in NPT,NOT STATED,NOT STATED,3/4 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+521,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M20x2.5,m20,60 mm,60 mm,A2,a2,Plain,plain
+522,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M16x2.0,m16,25 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,yellow zinc
+523,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,4 mil,4 mil,Purple,purple
+524,True,Hex Cap Screw,NOT STATED,Steel,steel,M16x2.0,m16,25 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+525,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,3/8 in,NOT STATED,3/8 in,2 Flute,2 flute,TiAlN Coated,NOT STATED
+526,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,1/4-20,NOT STATED,1 in,1 in,Grade 8,NOT STATED,Plain,NOT STATED
+527,True,Hex Nut,NOT STATED,Steel,steel,5/8-11,5/8,NOT STATED,NOT STATED,Grade 2,NOT STATED,NOT STATED,NOT STATED
+528,True,Self-Drilling Screw,NOT STATED,Steel,steel,#10,NOT STATED,1 in,NOT STATED,Hex Washer Head,hexagonal washer head,Zinc Plated,NOT STATED
+529,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+530,True,Flat Washer,flat washer,Stainless 18-8,steel,7/16,7/16,NOT STATED,NOT STATED,18-8,18-8,Plain,plain
+531,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+532,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+533,True,Carriage Bolt,carriage bolt,Steel,NOT STATED,5/16-18,1/2 in,3-1/2 in,3-1/2 in,Grade 5,NOT STATED,Plain,NOT STATED
+534,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+535,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,M8x1.25,m8 x 1.25,25 mm,25 mm,A4,a4,Plain,NOT STATED
+536,True,Worm Gear Hose Clamp,NOT STATED,Zinc Plated Steel,steel,7-13 mm,7-13 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+537,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+538,True,Wire Connector,NOT STATED,Nylon,nylon,Butt Splice,butt splice,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,NOT STATED,NOT STATED
+539,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,12 mm,NOT STATED,NOT STATED,12 mm,NOT STATED,NOT STATED,Bright,NOT STATED
+540,True,Self-Drilling Screw,NOT STATED,NOT STATED,NOT STATED,#10,#10,2 in,NOT STATED,Flat Head Phillips,flat head phillips,Black Phosphate,NOT STATED
+541,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+542,True,Hex Cap Screw,NOT STATED,Steel,steel,1/2-13,1/2,4 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+543,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m20 x 2.5,16 mm,16 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+544,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Blue,blue
+545,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+546,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M6x1.0,m6 x 1.0,20 mm,20 mm,Class 12.9,NOT STATED,Plain,NOT STATED
+547,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-016,-016,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+548,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+549,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+550,True,O-Ring,o-ring,Silicone,NOT STATED,-006,-006,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+551,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,12/64 in,12/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+552,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M6x1.0,m6 x 1.0,50 mm,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+553,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,40 Grit,40 grit,Type 29,type 29
+554,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,6 in,6 in,6 in,Grade 2,grade 2,Plain,plain
+555,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,18 lb,18 lb,NOT STATED,NOT STATED
+556,True,Wood Screw,wood screw,Steel,steel,#10,NOT STATED,2-1/2 in,2-1/2 in,Pan Head Phillips,pan head phillips,NOT STATED,NOT STATED
+557,True,Carriage Bolt,carriage bolt,Steel,steel,7/16-14,NOT STATED,1-1/4 in,1-1/4 in,Grade 5,NOT STATED,NOT STATED,NOT STATED
+558,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+559,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,6 in,6 in,NOT STATED,6 in,40 lb,40 lb,Natural,natural
+560,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/4-20,1/4 in,5 in,1/4 in,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+561,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+562,True,Hex Cap Screw,NOT STATED,Steel,steel,M8x1.25,m8 x 1.25,40 mm,NOT STATED,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+563,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,NOT STATED,NOT STATED,Grade 2,NOT STATED,Plain,NOT STATED
+564,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,4 in,4 in,NOT STATED,4 in,120 lb,120 lb,Natural,natural
+565,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,1/2-13,1/2,3 in,3 in,18-8,18-8,Plain,plain
+566,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,4 mil,4 mil,Black,black
+567,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,M,m,NOT STATED,NOT STATED,8 mil,8 mil,Blue,blue
+568,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m20,60 mm,60 mm,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+569,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Smoke,smoke
+570,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,3/8-16,NOT STATED,2-1/2 in,1/2 in,316,316,Plain,NOT STATED
+571,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,alloy steel,M14x2.0,m14,25 mm,25 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+572,True,Flap Disc,NOT STATED,NOT STATED,NOT STATED,5 in,5 in,NOT STATED,5 in,60 Grit,60 grit,Type 29,type 29
+573,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,3/4-10,NOT STATED,1-1/2 in,NOT STATED,Grade 5,NOT STATED,Plain,NOT STATED
+574,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+575,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+576,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,NOT STATED,S,s,NOT STATED,NOT STATED,4 mil,4 mil,NOT STATED,NOT STATED
+577,True,Hex Nut,hexagonal nut,Steel,steel,#10-24,#10,NOT STATED,NOT STATED,Grade 2,NOT STATED,Black Oxide,NOT STATED
+578,True,Jobber Drill Bit,NOT STATED,Cobalt,cobalt,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+579,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1-8,NOT STATED,5 in,5 in,Grade 2,NOT STATED,Zinc Plated,NOT STATED
+580,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,5 in,Pan Head Phillips,pan head phillips,Plain,plain
+581,True,Jobber Drill Bit,jobber drill bit,Carbide,carbide,6.5 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+582,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,#10-24,NOT STATED,1-1/2 in,5 in,Grade 5,grade 5,Plain,NOT STATED
+583,True,Threaded Rod,threaded rod,Steel,steel,M14x2.0,NOT STATED,2000 mm,2000 mm,Class 10.9,class 10.9,Zinc Plated,zinc plated
+584,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,steel,M5x0.8,m5 x 0.8,40 mm,40 mm,A2,a2,Plain,NOT STATED
+585,True,Carriage Bolt,carriage bolt,Stainless 18-8,NOT STATED,1/2-13,1/2-13,NOT STATED,NOT STATED,18-8,18-8,NOT STATED,NOT STATED
+586,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,1,1-3/4 in,NOT STATED,Grade 2,NOT STATED,Black Oxide,black oxide
+587,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,alloy steel,1-8,NOT STATED,6 in,6 in,Grade 8,NOT STATED,Black Oxide,black oxide
+588,True,Socket Head Cap Screw,NOT STATED,NOT STATED,NOT STATED,#10-24,#10,3 in,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+589,True,Hex Flange Bolt,NOT STATED,Steel,steel,1-8,NOT STATED,1 in,NOT STATED,Grade 2,grade 2,NOT STATED,NOT STATED
+590,True,Hex Cap Screw,NOT STATED,Steel,steel,M12x1.75,NOT STATED,100 mm,100 mm,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+591,True,Socket Head Cap Screw,NOT STATED,Alloy Steel,alloy steel,M12x1.75,m12 x 1.75,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+592,True,Square End Mill,NOT STATED,HSS,hss,1/8 in,1/8 in,NOT STATED,1/8 in,2 Flute,2 flute,NOT STATED,NOT STATED
+593,True,Flap Disc,NOT STATED,Ceramic,ceramic,180 mm,180 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+594,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,M6x1.0,NOT STATED,100 mm,100 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+595,True,Wood Screw,wood screw,NOT STATED,NOT STATED,#10,NOT STATED,1 in,1 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+596,True,Grinding Wheel,NOT STATED,NOT STATED,NOT STATED,180 mm,NOT STATED,6 mm,6 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+597,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,#10-24,#10-24,5 in,NOT STATED,Grade 2,grade 2,Black Oxide,NOT STATED
+598,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,NOT STATED,NOT STATED
+599,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+600,True,JIC 90 Degree Elbow Adapter,NOT STATED,NOT STATED,NOT STATED,-8 JIC x 1 NPT,-8 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,zinc plated
+601,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,NOT STATED,NOT STATED
+602,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,Purple,purple
+603,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+604,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,1,1 in,1 in,316,316,Plain,plain
+605,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-029,-029,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+606,True,Threaded Rod,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m10 x 1.5,2000 mm,2000 mm,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+607,True,Jobber Drill Bit,NOT STATED,HSS,steel,10/64 in,10/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+608,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,3/8-16,3/8-16,3 in,3 in,316,316,Plain,NOT STATED
+609,True,Carriage Bolt,NOT STATED,Steel,steel,1-8,NOT STATED,1-3/4 in,1-3/4 in,Grade 8,NOT STATED,Black Oxide,black oxide
+610,True,Carriage Bolt,NOT STATED,Steel,NOT STATED,7/16-14,7/16,3 in,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+611,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,m,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,black oxide
+612,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+613,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,1 in,NOT STATED,Grade 8,NOT STATED,Plain,NOT STATED
+614,True,Square End Mill,NOT STATED,Carbide,carbide,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+615,True,JIC Straight Adapter,NOT STATED,Steel,NOT STATED,-6 JIC x 1/4 NPT,NOT STATED,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+616,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,NOT STATED,6 in,NOT STATED,Grade 8,NOT STATED,Black Oxide,NOT STATED
+617,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/2-13,1/2,3-1/2 in,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+618,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,6 in,6 in,NOT STATED,6 in,40 lb,40 lb,Natural,natural
+619,True,Hex Flange Bolt,NOT STATED,Steel,steel,#10-24,#10,3-1/2 in,NOT STATED,Grade 5,NOT STATED,Plain,NOT STATED
+620,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M8x1.25,m8 x 1.25,40 mm,NOT STATED,Class 8.8,NOT STATED,Plain,plain
+621,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+622,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,M8x1.25,m,50 mm,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+623,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+624,True,Hex Nut,hexagonal nut,Steel,steel,5/8-11,5/8-11,NOT STATED,NOT STATED,Grade 2,grade 2,Yellow Zinc,yellow zinc
+625,True,Jobber Drill Bit,NOT STATED,NOT STATED,NOT STATED,30/64 in,30/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+626,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/4-10,3/4-10,2 in,2 in,Grade 2,NOT STATED,Zinc Plated,NOT STATED
+627,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+628,True,JIC Straight Adapter,NOT STATED,Steel,steel,-10 JIC x 3/8 NPT,-10 jic x 3/8 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+629,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,1-3/4 in,NOT STATED,Grade 2,NOT STATED,Yellow Zinc,NOT STATED
+630,True,Hex Flange Bolt,NOT STATED,Steel,steel,1/2-13,1,NOT STATED,NOT STATED,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+631,True,Flap Disc,NOT STATED,NOT STATED,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+632,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+633,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m20,80 mm,80 mm,Class 10.9,NOT STATED,Zinc Plated,NOT STATED
+634,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+635,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,1-1/2 in,1/2 in,Grade 5,grade 5,Black Oxide,black oxide
+636,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,1/2 in,2-1/2 in,2-1/2 in,Grade 8,NOT STATED,Black Oxide,black oxide
+637,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M20x2.5,NOT STATED,60 mm,NOT STATED,A2,a2,Plain,NOT STATED
+638,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+639,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+640,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,M,m,NOT STATED,NOT STATED,8 mil,8 mil,Purple,purple
+641,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Indoor/Outdoor,indoor/outdoor
+642,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,5 in,NOT STATED,Grade 2,grade 2,NOT STATED,NOT STATED
+643,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,NOT STATED
+644,True,Tee,tee,Stainless 316,NOT STATED,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+645,True,Grinding Wheel,grinding wheel,Zirconia,NOT STATED,4-1/2 in,NOT STATED,3 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+646,True,JIC Straight Adapter,NOT STATED,NOT STATED,NOT STATED,-16 JIC x 1 NPT,-16 jic x 1 npt,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,zinc plated
+647,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Clear,clear
+648,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+649,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,7/16-14,7/16,NOT STATED,NOT STATED,Grade 5,NOT STATED,Plain,NOT STATED
+650,True,Flap Disc,NOT STATED,Zirconia,NOT STATED,180 mm,180 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+651,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,m14,100 mm,NOT STATED,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+652,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,5/8,1 in,NOT STATED,316,316,NOT STATED,NOT STATED
+653,True,Threaded Rod,NOT STATED,Steel,steel,M8x1.25,m,1000 mm,1000 mm,Class 8.8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+654,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+655,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,M6x1.0,m6,80 mm,80 mm,A4,a4,NOT STATED,NOT STATED
+656,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/4-10,NOT STATED,5 in,5 in,NOT STATED,NOT STATED,Hot-Dip Galvanized,NOT STATED
+657,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,1/2-13,NOT STATED,1/2 in,5 in,316,316,Plain,NOT STATED
+658,True,Cable Tie,NOT STATED,NOT STATED,NOT STATED,4 in,4 in,NOT STATED,4 in,40 lb,40 lb,Natural,natural
+659,True,Hex Cap Screw,NOT STATED,Steel,steel,5/16-18,NOT STATED,3-1/2 in,NOT STATED,Grade 8,grade 8,Hot-Dip Galvanized,NOT STATED
+660,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+661,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Yellow,yellow
+662,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+663,True,O-Ring,NOT STATED,NOT STATED,NOT STATED,-036,-036,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+664,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1-8,NOT STATED,1-3/4 in,NOT STATED,Grade 8,NOT STATED,Plain,NOT STATED
+665,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+666,True,Socket Set Screw,NOT STATED,Alloy Steel,NOT STATED,M5x0.8,m5,25 mm,25 mm,Cup Point,cup point,NOT STATED,NOT STATED
+667,True,Wood Screw,NOT STATED,NOT STATED,NOT STATED,#6,NOT STATED,1-1/2 in,5 in,NOT STATED,NOT STATED,Plain,NOT STATED
+668,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Yellow,yellow
+669,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,anti-fog/anti-scratch,Amber,amber
+670,True,Square End Mill,NOT STATED,Carbide,carbide,1/2 in,1/2 in,NOT STATED,1/2 in,2 Flute,2 flute,Uncoated,uncoated
+671,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,#10-24,NOT STATED,1/2 in,1/2 in,NOT STATED,NOT STATED,Plain,NOT STATED
+672,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,NOT STATED,NOT STATED
+673,True,Hex Flange Bolt,NOT STATED,Alloy Steel,alloy steel,1/4-20,NOT STATED,2-1/2 in,2-1/2 in,Grade 8,NOT STATED,Plain,plain
+674,True,Worm Gear Hose Clamp,NOT STATED,Stainless 316,NOT STATED,11-20 mm,NOT STATED,NOT STATED,20 mm,NOT STATED,316,NOT STATED,NOT STATED
+675,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,M8x1.25,m,40 mm,40 mm,Class 8.8,NOT STATED,Plain,NOT STATED
+676,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,5/16-18,NOT STATED,1-1/2 in,NOT STATED,18-8,18-8,NOT STATED,NOT STATED
+677,True,Sheet Metal Screw,NOT STATED,Steel,steel,#10,NOT STATED,1/2 in,1/2 in,NOT STATED,NOT STATED,Plain,NOT STATED
+678,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,11 in,11 in,NOT STATED,NOT STATED,50 lb,50 lb,Natural,NOT STATED
+679,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,NOT STATED,NOT STATED
+680,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,120 Grit,120 grit,Type 29,type 29
+681,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+682,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,3/4-10,3/4,5 in,NOT STATED,Grade 8,grade 8,Zinc Plated,NOT STATED
+683,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M5x0.8,m5 x 0.8,80 mm,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+684,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M6x1.0,m6 x 1.0,60 mm,60 mm,Class 8.8,NOT STATED,Yellow Zinc,NOT STATED
+685,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,1/4-20,NOT STATED,2-1/2 in,NOT STATED,316,316,Plain,plain
+686,True,Hex Cap Screw,NOT STATED,Steel,steel,1/2-13,NOT STATED,1/2 in,5 in,Grade 8,grade 8,Hot-Dip Galvanized,NOT STATED
+687,True,Threaded Rod,NOT STATED,Steel,NOT STATED,M8x1.25,NOT STATED,2000 mm,2000 mm,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+688,True,Tee,tee,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+689,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+690,True,Hex Flange Bolt,NOT STATED,Steel,steel,7/16-14,7/16,NOT STATED,NOT STATED,Grade 5,NOT STATED,Plain,NOT STATED
+691,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,#10-24,#10,3 in,3 in,Grade 2,grade 2,Yellow Zinc,NOT STATED
+692,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,ring terminal #10,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+693,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,NOT STATED,316,316,Plain,NOT STATED
+694,True,Grinding Wheel,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,NOT STATED,NOT STATED,Type 27,type 27
+695,True,Hex Nut,hexagonal nut,Steel,NOT STATED,7/16-14,7/16,NOT STATED,NOT STATED,Grade 8,NOT STATED,Yellow Zinc,NOT STATED
+696,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-010,-010,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+697,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,M,m,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+698,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal #10,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Yellow,yellow
+699,True,Jobber Drill Bit,NOT STATED,HSS,steel,6.5 mm,6.5 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+700,True,O-Ring,o-ring,Buna-N,nitrile,-015,-015,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+701,True,Grinding Wheel,NOT STATED,Aluminum Oxide,NOT STATED,125 mm,125 mm,1/8 in,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+702,True,Hex Flange Bolt,NOT STATED,Steel,steel,5/16-18,1/2,2-1/2 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,zinc plated
+703,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M12x1.75,m12 x 1.75,60 mm,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+704,True,Carriage Bolt,carriage bolt,Steel,steel,3/4-10,5 in,2-1/2 in,5 in,Grade 8,grade 8,Zinc Plated,zinc plated
+705,True,Jobber Drill Bit,NOT STATED,HSS,hss,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+706,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M14x2.0,m14 x 2.0,25 mm,25 mm,Class 10.9,NOT STATED,Black Oxide,black oxide
+707,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M16x2.0,m16,25 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+708,True,Grinding Wheel,NOT STATED,NOT STATED,NOT STATED,125 mm,125 mm,3 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+709,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,18 lb,18 lb,Natural,natural
+710,True,Square End Mill,square end mill,Carbide,carbide,3/8 in,NOT STATED,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,tialn coated
+711,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,7/16-14,NOT STATED,2-1/2 in,2-1/2 in,Grade 2,grade 2,NOT STATED,NOT STATED
+712,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,5/16-18,6 in,6 in,6 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+713,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,11 in,11 in,NOT STATED,NOT STATED,40 lb,40 lb,Black,black
+714,True,Square End Mill,NOT STATED,Carbide,NOT STATED,1/2 in,1/2 in,NOT STATED,1/2 in,2 Flute,2 flute,Uncoated,NOT STATED
+715,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,M14x2.0,m14 x 2.0,30 mm,30 mm,A4,NOT STATED,Plain,plain
+716,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,12 mm,12 mm,NOT STATED,12 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+717,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+718,True,Jobber Drill Bit,NOT STATED,HSS,steel,30/64 in,30/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+719,True,O-Ring,NOT STATED,Silicone,NOT STATED,-033,-033,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+720,True,Square End Mill,NOT STATED,Carbide,carbide,1/2 in,1/2 in,NOT STATED,1/2 in,2 Flute,2 flute,Uncoated,uncoated
+721,True,Flap Disc,NOT STATED,Zirconia,zirconia,125 mm,125 mm,NOT STATED,NOT STATED,40 Grit,40 grit,Type 29,type 29
+722,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,M10x1.5,m10,16 mm,16 mm,NOT STATED,NOT STATED,Yellow Zinc,yellow zinc
+723,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,M16x2.0,m16 x 2.0,25 mm,25 mm,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+724,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Natural,natural
+725,True,Flap Disc,flap disc,NOT STATED,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+726,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,3/8-16,3/8 in,5 in,3/8 in,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+727,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+728,True,Wood Screw,NOT STATED,NOT STATED,NOT STATED,#8,NOT STATED,1-1/2 in,NOT STATED,Flat Head Phillips,flat head phillips,Zinc Plated,NOT STATED
+729,True,Hex Cap Screw,NOT STATED,Steel,steel,M16x2.0,m16 x 2.0,25 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,yellow zinc
+730,True,Hex Cap Screw,hexagonal cap screw,Alloy Steel,alloy steel,M12x1.75,NOT STATED,12 mm,NOT STATED,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+731,True,Carriage Bolt,NOT STATED,Alloy Steel,NOT STATED,1/2-13,1/2-13,6 in,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+732,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,NOT STATED
+733,True,90 Degree Elbow,NOT STATED,Brass,brass,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+734,True,Grinding Wheel,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,NOT STATED,3 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+735,True,O-Ring,NOT STATED,EPDM,epdm,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+736,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+737,True,Wire Connector,NOT STATED,Nylon,nylon,Ring Terminal 1/4 in,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Blue,blue
+738,True,O-Ring,o-ring,Silicone,NOT STATED,-037,-037,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+739,True,Hex Flange Bolt,hexagonal flange bolt,Steel,steel,1/4-20,NOT STATED,6 in,6 in,Grade 2,grade 2,Yellow Zinc,yellow zinc
+740,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M10x1.5,NOT STATED,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+741,True,O-Ring,NOT STATED,EPDM,epdm,-031,-031,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+742,True,O-Ring,NOT STATED,EPDM,NOT STATED,-038,-038,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+743,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Black,black
+744,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+745,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,#10-24,NOT STATED,2-1/2 in,1/2 in,NOT STATED,NOT STATED,Plain,NOT STATED
+746,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,4 in,4 in,Grade 8,grade 8,Plain,NOT STATED
+747,True,Hex Cap Screw,NOT STATED,Steel,steel,M6x1.0,m6 x 1.0,60 mm,60 mm,Class 10.9,NOT STATED,Hot-Dip Galvanized,NOT STATED
+748,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,7/16-14,NOT STATED,1-3/4 in,1-3/4 in,18-8,18-8,Plain,NOT STATED
+749,True,Nylon Insert Lock Nut,NOT STATED,Alloy Steel,NOT STATED,1/4-20,1/4 in,NOT STATED,1/4 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+750,True,Carriage Bolt,NOT STATED,Steel,steel,3/8-16,1/2 in,3-1/2 in,3-1/2 in,Grade 2,NOT STATED,Black Oxide,NOT STATED
+751,True,Hex Flange Bolt,hexagonal flange bolt,Alloy Steel,alloy steel,5/16-18,NOT STATED,3-1/2 in,3-1/2 in,Grade 8,grade 8,Black Oxide,black oxide
+752,True,Jobber Drill Bit,NOT STATED,HSS,steel,12 mm,12 mm,NOT STATED,12 mm,NOT STATED,NOT STATED,TiN Coated,tin coated
+753,True,Worm Gear Hose Clamp,NOT STATED,Stainless 316,NOT STATED,17-32 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,316,NOT STATED,NOT STATED
+754,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+755,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+756,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,Type 29,type 29
+757,True,JIC 90 Degree Elbow Adapter,NOT STATED,Steel,steel,-8 JIC x 1 NPT,-8 jic x 1 npt,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+758,True,Hex Flange Bolt,NOT STATED,Steel,steel,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,black oxide
+759,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,1/4-20,NOT STATED,2-1/2 in,1/2 in,316,316,Plain,NOT STATED
+760,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+761,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,5/16-18,NOT STATED,3 in,3 in,Grade 8,NOT STATED,Black Oxide,black oxide
+762,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+763,True,Square End Mill,NOT STATED,Carbide,carbide,1/2 in,1/2 in,NOT STATED,1/2 in,2 Flute,2 flute,Uncoated,uncoated
+764,True,Jobber Drill Bit,NOT STATED,Carbide,carbide,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+765,True,Wood Screw,wood screw,NOT STATED,NOT STATED,#12,#12,2 in,2 in,Flat Head Phillips,flat head phillips,Zinc Plated,NOT STATED
+766,True,Jobber Drill Bit,NOT STATED,Carbide,carbide,6/64 in,6/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+767,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-4 JIC x 1 NPT,-4 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,NOT STATED,Plain,plain
+768,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,1,6 in,NOT STATED,Grade 2,NOT STATED,Plain,NOT STATED
+769,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,Black,black
+770,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m20,30 mm,30 mm,Class 8.8,NOT STATED,NOT STATED,NOT STATED
+771,True,Self-Drilling Screw,NOT STATED,NOT STATED,NOT STATED,#12,#12,2-1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Zinc Plated,zinc plated
+772,True,Hex Cap Screw,NOT STATED,Steel,steel,1/4-20,NOT STATED,2-1/2 in,5 in,Grade 5,NOT STATED,Yellow Zinc,yellow zinc
+773,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+774,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+775,True,Jobber Drill Bit,NOT STATED,Cobalt,cobalt,6 mm,6 mm,NOT STATED,6 mm,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+776,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,40 Grit,40 grit,Type 29,type 29
+777,True,Wire Connector,NOT STATED,Nylon,nylon,Butt Splice,butt splice,NOT STATED,NOT STATED,22-18 AWG,22-18 awg,Blue,blue
+778,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,plain
+779,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,5/16-18,NOT STATED,6 in,6 in,18-8,18-8,NOT STATED,NOT STATED
+780,True,Sheet Metal Screw,sheet metal screw,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+781,True,Hex Flange Bolt,NOT STATED,Steel,steel,M12x1.75,m12 x 1.75,60 mm,NOT STATED,Class 8.8,NOT STATED,Zinc Plated,NOT STATED
+782,True,Flap Disc,NOT STATED,Ceramic,ceramic,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,NOT STATED,NOT STATED
+783,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-8 JIC x 3/4 NPT,NOT STATED,NOT STATED,NOT STATED,JIC 37,NOT STATED,NOT STATED,NOT STATED
+784,True,Threaded Rod,threaded rod,Steel,steel,M8x1.25,NOT STATED,2000 mm,2000 mm,Class 8.8,class 8.8,Black Oxide,black oxide
+785,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+786,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,2XL,2xl,NOT STATED,NOT STATED,8 mil,8 mil,Purple,purple
+787,True,Self-Drilling Screw,NOT STATED,Stainless 18-8,NOT STATED,#14,NOT STATED,3/4 in,NOT STATED,Flat Head Phillips,flat head phillips,Plain,NOT STATED
+788,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,4 mil,4 mil,Blue,NOT STATED
+789,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+790,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,5 mm,5 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+791,True,O-Ring,NOT STATED,NOT STATED,NOT STATED,-023,-023,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+792,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,#10,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+793,True,Hex Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M5x0.8,NOT STATED,12 mm,NOT STATED,A2,a2,NOT STATED,NOT STATED
+794,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M6x1.0,NOT STATED,50 mm,NOT STATED,Class 12.9,NOT STATED,Plain,NOT STATED
+795,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,3/4-10,3/4,6 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,NOT STATED
+796,True,Hex Cap Screw,NOT STATED,Stainless 18-8,steel,M8x1.25,m8 x 1.25,40 mm,40 mm,A2,a2,Plain,plain
+797,True,Hex Flange Bolt,NOT STATED,Steel,steel,M5x0.8,m5 x 0.8,30 mm,30 mm,Class 10.9,NOT STATED,Yellow Zinc,yellow zinc
+798,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,NOT STATED,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+799,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+800,True,Flap Disc,flap disc,Zirconia,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Type 29,type 29
+801,True,Threaded Rod,NOT STATED,Stainless 18-8,NOT STATED,5/16-18,5/16,36 in,NOT STATED,18-8,18-8,NOT STATED,NOT STATED
+802,True,Grinding Wheel,NOT STATED,Zirconia,zirconia,4-1/2 in,NOT STATED,1/4 in,1/2 in,NOT STATED,NOT STATED,Type 27,type 27
+803,True,Sheet Metal Screw,NOT STATED,Stainless 18-8,NOT STATED,#10,NOT STATED,1-1/2 in,1-1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+804,True,Coupling,NOT STATED,Stainless 316,NOT STATED,1/2 in NPT,1/2 in npt,NOT STATED,1/2 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+805,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,Plain,plain
+806,True,Flap Disc,flap disc,Ceramic,ceramic,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,40 Grit,40 grit,Type 29,type 29
+807,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+808,True,O-Ring,o-ring,Buna-N,NOT STATED,-010,-010,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+809,True,Wood Screw,NOT STATED,Steel,steel,#6,NOT STATED,1-1/4 in,NOT STATED,Pan Head Phillips,pan head phillips,Zinc Plated,NOT STATED
+810,True,Threaded Rod,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,NOT STATED,2000 mm,2000 mm,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+811,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Amber,amber
+812,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+813,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,3/4-10,1,1 in,1 in,NOT STATED,NOT STATED,Black Oxide,black oxide
+814,True,Flap Disc,NOT STATED,Zirconia,zirconia,7 in,7 in,NOT STATED,NOT STATED,120 Grit,120 grit,Type 29,type 29
+815,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+816,True,Grinding Wheel,NOT STATED,Zirconia,NOT STATED,7 in,7 in,1/8 in,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+817,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,M10x1.5,m10 x 1.5,16 mm,16 mm,Class 8.8,class 8.8,Hot-Dip Galvanized,hot-dip galvanized
+818,True,Hex Flange Bolt,NOT STATED,Steel,steel,M6x1.0,NOT STATED,50 mm,50 mm,Class 8.8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+819,True,Carriage Bolt,carriage bolt,Stainless 18-8,stainless 18-8,1/2-13,NOT STATED,6 in,6 in,18-8,18-8,Plain,plain
+820,True,JIC 90 Degree Elbow Adapter,NOT STATED,NOT STATED,NOT STATED,-8 JIC x 1 NPT,-8 jic x 1 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+821,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,steel,M10x1.5,m10 x 1.5,70 mm,NOT STATED,A2,a2,Plain,NOT STATED
+822,True,Nylon Insert Lock Nut,NOT STATED,NOT STATED,NOT STATED,5/16-18,5/16,NOT STATED,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+823,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,3/4-10,NOT STATED,1/2 in,1/2 in,Grade 5,grade 5,Plain,plain
+824,True,Sheet Metal Screw,sheet metal screw,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,5 in,Pan Head Phillips,pan head phillips,Plain,plain
+825,True,O-Ring,NOT STATED,Buna-N,nitrile,-029,-029,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+826,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-017,-017,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+827,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+828,True,Jobber Drill Bit,NOT STATED,HSS,steel,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+829,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+830,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,M14x2.0,m,20 mm,20 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+831,True,Hex Flange Bolt,NOT STATED,Steel,steel,M12x1.75,m,50 mm,50 mm,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+832,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+833,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,1 in,316,316,NOT STATED,NOT STATED
+834,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+835,True,JIC 90 Degree Elbow Adapter,NOT STATED,Stainless 316,NOT STATED,-12 JIC x 3/8 NPT,-12 jic x 3/8 npt,NOT STATED,NOT STATED,JIC 37,NOT STATED,Plain,NOT STATED
+836,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,NOT STATED,NOT STATED,Natural,natural
+837,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M8x1.25,NOT STATED,12 mm,12 mm,Class 12.9,NOT STATED,Zinc Plated,zinc plated
+838,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,amber
+839,True,Carriage Bolt,NOT STATED,Steel,steel,1/4-20,NOT STATED,4 in,NOT STATED,Grade 2,NOT STATED,Zinc Plated,NOT STATED
+840,True,Carriage Bolt,NOT STATED,Alloy Steel,alloy steel,7/16-14,NOT STATED,1/2 in,5 in,Grade 8,grade 8,Plain,NOT STATED
+841,True,Flap Disc,flap disc,Zirconia,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+842,True,Square End Mill,NOT STATED,HSS,hss,6 mm,6 mm,NOT STATED,6 mm,2 Flute,2 flute,Uncoated,uncoated
+843,True,Carriage Bolt,NOT STATED,Stainless 316,NOT STATED,7/16-14,NOT STATED,3-1/2 in,5 in,316,316,Plain,NOT STATED
+844,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,3/4 in,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+845,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,2XL,2xl,NOT STATED,NOT STATED,8 mil,8 mil,Black,black
+846,True,Socket Head Cap Screw,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,1 in,NOT STATED,316,316,Plain,NOT STATED
+847,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,1-3/4 in,1/4 in,Grade 2,NOT STATED,Yellow Zinc,NOT STATED
+848,True,Carriage Bolt,NOT STATED,Stainless 18-8,steel,1/2-13,NOT STATED,3 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+849,True,Disposable Nitrile Gloves,NOT STATED,NOT STATED,nitrile,L,l,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+850,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,#10-24,#10-24,NOT STATED,NOT STATED,Grade 8,NOT STATED,Zinc Plated,zinc plated
+851,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,natural
+852,True,Hex Nipple,hexagonal nipple,Galvanized Steel,NOT STATED,3/4 in NPT,3/4 in npt,NOT STATED,3/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+853,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,200 mm,200 mm,NOT STATED,NOT STATED,18 lb,18 lb,Black,black
+854,True,Nylon Insert Lock Nut,NOT STATED,NOT STATED,NOT STATED,7/16-14,7/16-14,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+855,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,steel,M10x1.5,NOT STATED,70 mm,70 mm,A2,a2,Plain,NOT STATED
+856,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m10 x 1.5,30 mm,30 mm,Class 12.9,NOT STATED,Black Oxide,NOT STATED
+857,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,NOT STATED
+858,True,Wood Screw,wood screw,Steel,NOT STATED,#10,#10,2 in,2 in,NOT STATED,NOT STATED,Black Phosphate,NOT STATED
+859,True,Sheet Metal Screw,NOT STATED,Steel,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,NOT STATED,NOT STATED,Plain,NOT STATED
+860,True,Hex Cap Screw,hexagonal cap screw,NOT STATED,NOT STATED,5/8-11,NOT STATED,6 in,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+861,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,5/16-18,NOT STATED,1-3/4 in,1-3/4 in,Grade 8,NOT STATED,Zinc Plated,zinc plated
+862,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,NOT STATED,NOT STATED,Plain,plain
+863,True,Coupling,coupling,Brass,NOT STATED,2 in NPT,2 in npt,NOT STATED,2 in,150 PSI,150 psi,NOT STATED,NOT STATED
+864,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,1-1/2 in,NOT STATED,Grade 5,NOT STATED,Zinc Plated,zinc plated
+865,True,Hex Cap Screw,NOT STATED,Steel,steel,M12x1.75,m12,80 mm,80 mm,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+866,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,7/16-14,NOT STATED,3/4 in,NOT STATED,Grade 2,grade 2,Hot-Dip Galvanized,NOT STATED
+867,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/4-10,NOT STATED,2-1/2 in,5 in,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+868,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,3/8-16,NOT STATED,1 in,NOT STATED,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+869,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M12x1.75,m12 x 1.75,25 mm,NOT STATED,Class 12.9,NOT STATED,Plain,plain
+870,True,Hex Cap Screw,hexagonal cap screw,Steel,NOT STATED,M8x1.25,m8,40 mm,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+871,True,Self-Drilling Screw,NOT STATED,NOT STATED,NOT STATED,#14,#14,2 in,NOT STATED,Hex Washer Head,NOT STATED,Plain,plain
+872,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-10 JIC x 3/4 NPT,NOT STATED,NOT STATED,NOT STATED,NOT STATED,316,Plain,plain
+873,True,O-Ring,NOT STATED,Silicone,silicone,-020,-020,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+874,True,Jobber Drill Bit,NOT STATED,HSS,steel,24/64 in,24/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,NOT STATED
+875,True,Worm Gear Hose Clamp,NOT STATED,Stainless 316,NOT STATED,11-20 mm,11-20 mm,NOT STATED,20 mm,NOT STATED,316,NOT STATED,NOT STATED
+876,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,3/4-10,3/4,5 in,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+877,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,1/2-13,1/2,2-1/2 in,NOT STATED,Grade 5,NOT STATED,Hot-Dip Galvanized,NOT STATED
+878,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Clear,clear
+879,True,Tee,tee,NOT STATED,NOT STATED,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,150 PSI,150 psi,NOT STATED,NOT STATED
+880,True,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+881,True,Jobber Drill Bit,NOT STATED,HSS,hss,4/64 in,4/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+882,True,Flap Disc,NOT STATED,Ceramic,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,40 Grit,40 grit,Type 29,type 29
+883,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+884,True,Jobber Drill Bit,jobber drill bit,Cobalt,cobalt,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+885,True,Hex Cap Screw,NOT STATED,Stainless 316,NOT STATED,3/8-16,3/8-16,3 in,NOT STATED,NOT STATED,316,Plain,NOT STATED
+886,True,Carriage Bolt,carriage bolt,Steel,NOT STATED,3/4-10,3/4,NOT STATED,NOT STATED,Grade 5,NOT STATED,NOT STATED,NOT STATED
+887,True,Hex Cap Screw,NOT STATED,Steel,steel,M12x1.75,NOT STATED,100 mm,100 mm,Class 8.8,NOT STATED,Yellow Zinc,NOT STATED
+888,True,Flap Disc,flap disc,Zirconia,zirconia,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+889,True,JIC Straight Adapter,NOT STATED,Steel,steel,-12 JIC x 3/8 NPT,-12 jic x 3/8 npt,NOT STATED,NOT STATED,JIC 37,jic 37,Zinc Plated,NOT STATED
+890,True,Threaded Rod,NOT STATED,NOT STATED,NOT STATED,M8x1.25,NOT STATED,2000 mm,2000 mm,Class 8.8,NOT STATED,Black Oxide,NOT STATED
+891,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,M10x1.5,NOT STATED,100 mm,100 mm,A2,a2,Plain,plain
+892,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,1,1 in,NOT STATED,316,316,Plain,plain
+893,True,Flat Washer,flat washer,NOT STATED,NOT STATED,M24,m24,NOT STATED,NOT STATED,DIN 125,din 125,Black Oxide,NOT STATED
+894,True,Socket Set Screw,NOT STATED,Alloy Steel,alloy steel,1/2-13,1/2 in,1/2 in,1/2 in,Cup Point,cup point,Black Oxide,NOT STATED
+895,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,100 mm,100 mm,NOT STATED,100 mm,NOT STATED,NOT STATED,Black,black
+896,True,Split Lock Washer,NOT STATED,Stainless 316,NOT STATED,M6,m6,NOT STATED,NOT STATED,A4,a4,Plain,plain
+897,True,90 Degree Elbow,NOT STATED,Brass,NOT STATED,1-1/4 in NPT,1-1/4 in npt,NOT STATED,1-1/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+898,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,3/4-10,NOT STATED,1-3/4 in,NOT STATED,NOT STATED,NOT STATED,Zinc Plated,NOT STATED
+899,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M6x1.0,m6 x 1.0,60 mm,60 mm,Class 12.9,NOT STATED,Zinc Plated,NOT STATED
+900,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+901,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+902,True,Flap Disc,flap disc,Aluminum Oxide,NOT STATED,5 in,5 in,NOT STATED,5 in,60 Grit,60 grit,Type 29,type 29
+903,True,Jobber Drill Bit,NOT STATED,HSS,hss,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+904,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,M16x2.0,m16,25 mm,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,NOT STATED
+905,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/8-11,NOT STATED,2 in,2 in,Grade 2,NOT STATED,Plain,plain
+906,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,3/8,5 in,NOT STATED,Grade 2,NOT STATED,Hot-Dip Galvanized,NOT STATED
+907,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M10x1.5,m,35 mm,35 mm,Class 8.8,NOT STATED,Black Oxide,black oxide
+908,True,Safety Glasses,safety glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,NOT STATED,NOT STATED
+909,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+910,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M20x2.5,m20 x 2.5,20 mm,NOT STATED,NOT STATED,NOT STATED,Plain,NOT STATED
+911,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,7/16-14,NOT STATED,3/4 in,3/4 in,Grade 2,NOT STATED,Yellow Zinc,NOT STATED
+912,True,Hex Cap Screw,NOT STATED,Steel,steel,M14x2.0,m14 x 2.0,30 mm,30 mm,Class 10.9,NOT STATED,NOT STATED,NOT STATED
+913,True,Cable Tie,NOT STATED,Nylon 6/6,nylon,200 mm,200 mm,NOT STATED,NOT STATED,18 lb,18 lb,Natural,natural
+914,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,80 Grit,80 grit,Type 29,type 29
+915,True,Jobber Drill Bit,NOT STATED,HSS,hss,16/64 in,16/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,NOT STATED
+916,True,Hex Cap Screw,NOT STATED,NOT STATED,NOT STATED,5/8-11,1,1-1/4 in,NOT STATED,Grade 8,NOT STATED,NOT STATED,NOT STATED
+917,True,Hex Flange Bolt,NOT STATED,Steel,steel,3/8-16,1/2 in,3-1/2 in,3-1/2 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+918,True,JIC Straight Adapter,NOT STATED,Stainless 316,NOT STATED,-6 JIC x 1/4 NPT,NOT STATED,NOT STATED,NOT STATED,JIC 37,jic 37,Plain,NOT STATED
+919,True,Cable Tie,cable tie,Nylon 6/6,NOT STATED,6 in,6 in,NOT STATED,6 in,NOT STATED,NOT STATED,Black,black
+920,True,Hex Flange Bolt,NOT STATED,Steel,NOT STATED,M14x2.0,NOT STATED,100 mm,100 mm,Class 10.9,NOT STATED,Black Oxide,NOT STATED
+921,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,heat shrink butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+922,True,Flap Disc,NOT STATED,Zirconia,zirconia,7 in,7 in,NOT STATED,NOT STATED,60 Grit,NOT STATED,Type 29,type 29
+923,True,Nylon Insert Lock Nut,NOT STATED,Alloy Steel,alloy steel,M10x1.5,m,NOT STATED,NOT STATED,Class 12.9,NOT STATED,Black Oxide,black oxide
+924,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M14x2.0,m14 x 2.0,60 mm,60 mm,NOT STATED,NOT STATED,Zinc Plated,zinc plated
+925,True,Wood Screw,wood screw,NOT STATED,NOT STATED,#14,NOT STATED,1 in,1 in,Pan Head Phillips,pan head phillips,Zinc Plated,NOT STATED
+926,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+927,True,Sheet Metal Screw,sheet metal screw,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,1/2 in,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+928,True,Carriage Bolt,carriage bolt,Steel,steel,3/4-10,NOT STATED,1-3/4 in,1-3/4 in,Grade 2,grade 2,Yellow Zinc,yellow zinc
+929,True,Coupling,NOT STATED,Brass,NOT STATED,1-1/2 in NPT,1-1/2 in npt,NOT STATED,1-1/2 in,3000 PSI,3000 psi,NOT STATED,NOT STATED
+930,True,Carriage Bolt,NOT STATED,NOT STATED,NOT STATED,1-8,NOT STATED,1-3/4 in,1-3/4 in,NOT STATED,NOT STATED,Hot-Dip Galvanized,NOT STATED
+931,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,100 mm,100 mm,NOT STATED,100 mm,NOT STATED,NOT STATED,Black,black
+932,True,Jobber Drill Bit,NOT STATED,HSS,steel,10/64 in,10/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+933,True,Hex Cap Screw,hexagonal cap screw,Steel,steel,M14x2.0,NOT STATED,12 mm,12 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+934,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,4 mil,4 mil,Blue,blue
+935,True,Sheet Metal Screw,sheet metal screw,Stainless 18-8,steel,#14,NOT STATED,2-1/2 in,5 in,Flat Head Phillips,flat head phillips,NOT STATED,NOT STATED
+936,True,Grinding Wheel,grinding wheel,Zirconia,NOT STATED,180 mm,180 mm,1/4 in,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+937,True,Sheet Metal Screw,NOT STATED,NOT STATED,NOT STATED,#10,NOT STATED,1/2 in,NOT STATED,Pan Head Phillips,pan head phillips,Plain,NOT STATED
+938,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,NOT STATED,1 in,NOT STATED,316,316,Plain,NOT STATED
+939,True,Grinding Wheel,NOT STATED,Zirconia,zirconia,125 mm,NOT STATED,1/8 in,1/8 in,NOT STATED,NOT STATED,Type 27,type 27
+940,True,Hex Flange Bolt,NOT STATED,Alloy Steel,NOT STATED,M10x1.5,NOT STATED,100 mm,100 mm,Class 12.9,NOT STATED,Plain,plain
+941,True,Hex Flange Bolt,NOT STATED,Stainless 18-8,NOT STATED,M6x1.0,NOT STATED,60 mm,60 mm,A2,a2,Plain,plain
+942,True,Hex Cap Screw,NOT STATED,Alloy Steel,NOT STATED,M8x1.25,m8 x 1.25,50 mm,NOT STATED,Class 12.9,NOT STATED,NOT STATED,NOT STATED
+943,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,M5x0.8,m5,NOT STATED,NOT STATED,Class 10.9,NOT STATED,Yellow Zinc,yellow zinc
+944,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,115 mm,115 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+945,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,5/8-11,1 in,NOT STATED,316,316,Plain,NOT STATED
+946,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,XL,xl,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+947,True,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+948,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,120 lb,120 lb,Natural,NOT STATED
+949,True,Square End Mill,NOT STATED,Carbide,NOT STATED,1/8 in,1/8 in,NOT STATED,1/8 in,2 Flute,2 flute,NOT STATED,NOT STATED
+950,True,Threaded Rod,threaded rod,Stainless 316,NOT STATED,1-8,NOT STATED,72 in,72 in,316,316,Plain,NOT STATED
+951,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,6 in,6 in,NOT STATED,6 in,40 lb,40 lb,NOT STATED,NOT STATED
+952,True,Socket Head Cap Screw,NOT STATED,NOT STATED,NOT STATED,M10x1.5,m,70 mm,NOT STATED,A2,a2,Plain,plain
+953,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,5/16-18,NOT STATED,1-1/2 in,1-1/2 in,316,316,Plain,plain
+954,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-036,-036,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+955,True,Self-Drilling Screw,NOT STATED,Steel,steel,#12,NOT STATED,2-1/2 in,2-1/2 in,Flat Head Phillips,flat head phillips,Black Phosphate,NOT STATED
+956,True,Jobber Drill Bit,NOT STATED,HSS,hss,28/64 in,28/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,NOT STATED
+957,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,3/8-16,3/8,1/2 in,2 in,Grade 8,grade 8,Hot-Dip Galvanized,NOT STATED
+958,True,Flap Disc,NOT STATED,Zirconia,NOT STATED,7 in,7 in,NOT STATED,NOT STATED,120 Grit,120 grit,NOT STATED,NOT STATED
+959,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,5/16-18,1,1 in,NOT STATED,Grade 8,grade 8,Plain,NOT STATED
+960,True,Hex Cap Screw,NOT STATED,Alloy Steel,alloy steel,5/16-18,NOT STATED,4 in,4 in,Grade 8,NOT STATED,Zinc Plated,NOT STATED
+961,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,anti-scratch,Amber,amber
+962,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Black,black
+963,True,Wire Connector,NOT STATED,Nylon,NOT STATED,Spade Terminal #8,NOT STATED,NOT STATED,NOT STATED,16-14 AWG,16-14 awg,Yellow,yellow
+964,True,Grinding Wheel,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,NOT STATED,6 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+965,True,Jobber Drill Bit,NOT STATED,HSS,hss,3 mm,3 mm,NOT STATED,3 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+966,True,Flap Disc,flap disc,Ceramic,ceramic,5 in,5 in,NOT STATED,5 in,60 Grit,60 grit,Type 29,type 29
+967,True,Hex Cap Screw,NOT STATED,Steel,NOT STATED,7/16-14,7/16,3 in,3 in,Grade 5,NOT STATED,Black Oxide,NOT STATED
+968,True,Wire Connector,NOT STATED,Nylon,nylon,Heat Shrink Butt Splice,butt splice,NOT STATED,NOT STATED,12-10 AWG,12-10 awg,Yellow,yellow
+969,True,O-Ring,NOT STATED,Silicone,silicone,-031,-031,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+970,True,Hex Flange Bolt,NOT STATED,NOT STATED,NOT STATED,1/4-20,NOT STATED,1/2 in,1/2 in,Grade 8,NOT STATED,Hot-Dip Galvanized,NOT STATED
+971,True,Hex Cap Screw,NOT STATED,Steel,steel,1/2-13,1/2 in,3 in,1/2 in,Grade 2,grade 2,Hot-Dip Galvanized,NOT STATED
+972,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,300 mm,300 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Natural,natural
+973,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,indoor/outdoor
+974,True,Jobber Drill Bit,NOT STATED,HSS,hss,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,black oxide
+975,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,M,m,NOT STATED,NOT STATED,8 mil,8 mil,Blue,blue
+976,True,Socket Head Cap Screw,NOT STATED,Stainless 316,NOT STATED,5/8-11,1,1 in,NOT STATED,316,316,Plain,NOT STATED
+977,True,O-Ring,NOT STATED,Buna-N,NOT STATED,-037,-037,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+978,True,Flap Disc,NOT STATED,Aluminum Oxide,NOT STATED,4-1/2 in,4-1/2 in,NOT STATED,1/2 in,120 Grit,120 grit,Type 29,type 29
+979,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,TiN Coated,tin coated
+980,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+981,True,Threaded Rod,threaded rod,Steel,steel,M12x1.75,m12 x 1.75,2000 mm,2000 mm,Class 10.9,NOT STATED,Zinc Plated,zinc plated
+982,True,Carriage Bolt,carriage bolt,Alloy Steel,alloy steel,1/4-20,NOT STATED,4 in,4 in,Grade 8,NOT STATED,Black Oxide,black oxide
+983,True,Square End Mill,NOT STATED,Carbide,NOT STATED,3/8 in,3/8 in,NOT STATED,3/8 in,4 Flute,4 flute,TiAlN Coated,NOT STATED
+984,True,Grinding Wheel,NOT STATED,Zirconia,NOT STATED,4-1/2 in,NOT STATED,6 mm,NOT STATED,NOT STATED,NOT STATED,Type 27,type 27
+985,True,Cable Tie,NOT STATED,Nylon 6/6,NOT STATED,4 in,4 in,NOT STATED,4 in,120 lb,120 lb,Black,NOT STATED
+986,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Indoor/Outdoor,indoor/outdoor
+987,True,Socket Head Cap Screw,NOT STATED,Stainless 18-8,NOT STATED,M10x1.5,m10 x 1.5,70 mm,70 mm,A2,NOT STATED,Plain,plain
+988,True,Hex Nipple,hexagonal nipple,Galvanized Steel,NOT STATED,3/4 in NPT,3/4 in npt,NOT STATED,3/4 in,150 PSI,150 psi,NOT STATED,NOT STATED
+989,True,Jobber Drill Bit,NOT STATED,Carbide,NOT STATED,14/64 in,14/64 in,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Black Oxide,NOT STATED
+990,True,Flap Disc,NOT STATED,NOT STATED,NOT STATED,125 mm,125 mm,NOT STATED,NOT STATED,60 Grit,60 grit,NOT STATED,NOT STATED
+991,True,O-Ring,o-ring,Silicone,NOT STATED,-037,-037,NOT STATED,NOT STATED,90A,90a,NOT STATED,NOT STATED
+992,True,Carriage Bolt,NOT STATED,Steel,steel,3/8-16,1/2 in,2-1/2 in,2-1/2 in,Grade 8,NOT STATED,Black Oxide,NOT STATED
+993,True,Hex Flange Bolt,NOT STATED,Stainless 316,NOT STATED,1/2-13,NOT STATED,2 in,2 in,316,316,Plain,NOT STATED
+994,True,Carriage Bolt,NOT STATED,Stainless 18-8,NOT STATED,1/2-13,NOT STATED,3 in,3 in,NOT STATED,18-8,Plain,NOT STATED
+995,True,O-Ring,NOT STATED,EPDM,epdm,-038,-038,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+996,True,O-Ring,o-ring,Silicone,NOT STATED,-037,-037,NOT STATED,NOT STATED,70A,70a,NOT STATED,NOT STATED
+997,True,Jobber Drill Bit,NOT STATED,Cobalt,NOT STATED,4 mm,4 mm,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Bright,bright
+998,True,Disposable Nitrile Gloves,NOT STATED,Nitrile,nitrile,S,s,NOT STATED,NOT STATED,6 mil,6 mil,Blue,blue
+999,True,Safety Glasses,NOT STATED,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Fog,anti-fog,Amber,amber
